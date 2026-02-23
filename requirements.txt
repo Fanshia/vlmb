@@ -1,0 +1,12 @@
+peft>=0.10.0
+accelerate>=0.27.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+einops>=0.7.0
+transformers>=4.57.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+tqdm>=4.65.0

@@ -1,0 +1,1339 @@
+{
+  "27": {
+    "raw": "(B) orange",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "26": {
+    "raw": "(B) yellow",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "23": {
+    "raw": "I don't see a pink-haired woman or her handbag clearly visible in this image. The image shows a modern building with retail space at street level, parked cars, and some people in the distance, but I cannot definitively identify a pink-haired woman or determine the color of a han",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "25": {
+    "raw": "I don't see a bicycle in this image. The image shows a scenic waterfront scene with colorful boats (green, pink, and blue), mountains, buildings, and a blue sky with white clouds. There is no bicycle visible in the photograph.\n\nSince I must choose from the given options but there is no",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "22": {
+    "raw": "Looking at the image, I can see a golf bag on a cart being pulled by a golfer. In the background across the water, there is a vehicle visible near the buildings on the other side of the course.\n\nHowever, the question asks about an \"SUV car\" which I don't see clearly enough",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "24": {
+    "raw": "# Answer: (A) white\n\nThe river cruise ship/barge docked at the pier is predominantly **white** in color, with blue accents along the hull.",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "20": {
+    "raw": "I'm looking at the image to identify a shovel and determine its color. However, I don't see a clearly visible shovel in this winter cityscape photograph. The image shows a snow-covered playground with buildings, bare trees, and playground equipment, but I cannot definitively identify a shovel or its color",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "28": {
+    "raw": "(C) blue",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "32": {
+    "raw": "(B) red",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "30": {
+    "raw": "(B) red",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "29": {
+    "raw": "I don't see a clear man with a cap visible in this image. The photo shows a resort pool with palm trees, a beach, and a waterfront view with a city skyline in the background. There may be some people in the distance, but I cannot clearly identify a man's cap or determine its color",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "21": {
+    "raw": "Looking at the blue sail (second sailboat from the left), the symbol on it appears to be a **fish**.\n\nThe answer is **(C) fish**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "34": {
+    "raw": "Looking at the image, I can see a red fire hydrant or similar object on the left side of the pathway. However, the question asks about a helmet color.\n\nExamining the image more carefully, there appears to be a red object visible in the middle distance on the left side of the pathway.\n\nThe",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "31": {
+    "raw": "Looking at the image, I can see a telephone booth/box in the street scene. The telephone box appears to be **red** in color.\n\nHowever, since red is not among the given options (A) green, (B) white, (C) orange, (D) blue, and orange is",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "35": {
+    "raw": "(B) red",
+    "pred": "B",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "33": {
+    "raw": "Looking at the man in the foreground on the right side of the image, his cap appears to be a light neutral color.\n\nThe answer is **(A) yellow** or more accurately a light tan/beige color that could be described as yellowish in tone.",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "38": {
+    "raw": "(B) orange",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "39": {
+    "raw": "(C) purple",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "36": {
+    "raw": "Looking at the image, I can see a flower pot or planter on the front of the mausoleum building, and it appears to contain **white** flowers.\n\nThe answer is **(D) white**.",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "42": {
+    "raw": "The answer is **(B) white**.\n\nThe river cruise ship visible in the image is predominantly white in color.",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "40": {
+    "raw": "I don't see a motorcycle in this image. The image shows an outdoor market or fair with vendor tents, traditional thatched-roof buildings, and mountains in the background. There are people shopping and browsing colorful clothing and goods displayed under tents and canopies, but no motorcycle is visible in",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "41": {
+    "raw": "I don't see a clear man with a cap in the foreground of this image. The image shows a New York City street with garbage bags piled up, a black ornamental lamp post, tall buildings, and some pedestrians in the distance, but I cannot definitively identify a man wearing a cap with a",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "47": {
+    "raw": "(C) red",
+    "pred": "C",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "43": {
+    "raw": "I don't see any car visible in this image. The photo shows Piazza del Duomo in Milan, Italy, featuring the Milan Cathedral (Duomo), surrounding historic buildings, and a statue, but no car is prominently displayed in the frame.\n\nHowever, if I must choose from the given",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "44": {
+    "raw": "I need to locate the toothbrush in this dental office panoramic image.\n\nLooking at the image, I can see a dental chair in the center-right area of the room. Near the dental chair and equipment area, I can see what appears to be a toothbrush. Examining the to",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "45": {
+    "raw": "I don't see a clear handbag visible in this image. The photo shows a park area with benches by a pond, birch trees, and modern buildings in the background. There may be people in the distance, but I cannot make out a handbag clearly enough to determine its color with certainty",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "50": {
+    "raw": "(C) red",
+    "pred": "C",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "37": {
+    "raw": "I don't see a clock visible in this image. The image shows a bookstore called \"LIBROS\" with a yellow facade, green doors and window frames, and colorful decorations. There are red stools, flowers, and a bicycle outside the shop. However, there is no visible clock in the",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "46": {
+    "raw": "I'm looking at this image of a resort or hotel complex with palm trees, green lawn, and various colored buildings (beige, gray, and blue structures).\n\nHowever, I don't see a man or a person wearing a cap visible in this photograph. The image shows landscape, architecture, and vegetation, but",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "52": {
+    "raw": "(A) red",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "48": {
+    "raw": "I don't see a seesaw in this image. The image shows a beach scene with beach chairs (Strandk\u00f6rbe), elevated beach houses on stilts, and a building labeled \"Toiletten\" (toilets). There is no seesaw visible in the photograph.\n\nHowever, if",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "51": {
+    "raw": "Looking at the image, I can see a yellow object on the right side of the photograph in the park area. This appears to be the helmet being referenced in the question.\n\nThe answer is **(B) yellow**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "53": {
+    "raw": "Looking at the image, I can see a trash can in the courtyard area. The trash can appears to be **green**.\n\nThe answer is **(C) green**.",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "49": {
+    "raw": "I don't see any plastic stool clearly visible in this image. The image shows a large historic building decorated with red ribbons and bows during what appears to be the Christmas season, with pedestrians, crosswalks with green and white stripes, and city streets. \n\nHowever, since I must choose",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "54": {
+    "raw": "(D) blue",
+    "pred": "D",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "56": {
+    "raw": "(C)\n\nThe cyclist's box (the traffic sign warning box in the foreground at the bottom left) is yellow with a blue pedestrian crossing symbol.",
+    "pred": "C",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "55": {
+    "raw": "I don't see a person wearing a dress in this image. The image shows a Mediterranean-style outdoor restaurant or caf\u00e9 setting with white chairs, tables, traditional white-washed buildings, and a menu board in the foreground. There are no people visible wearing dresses in this photo.\n\nIf you're referring",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "57": {
+    "raw": "I don't see any bicycle visible in this image. The image shows an aerial view of Kathmandu Durbar Square in Nepal, featuring traditional Nepalese architecture with distinctive orange-red tiled roofs, golden spires, and temples, with mountains in the background. There are people visible in",
+    "pred": "D",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "60": {
+    "raw": "I don't see any dog in this image. The image shows a statue of Dante in what appears to be an Italian piazza (public square), with Renaissance-style buildings with terracotta-colored facades, outdoor caf\u00e9 seating with white umbrellas, and architectural details typical of Italian cities.\n\nSince",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "63": {
+    "raw": "(D) silver",
+    "pred": "D",
+    "label": "D",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "58": {
+    "raw": "I need to look for a flag in this image of a park with a large floral clock display.\n\nLooking at the image, I can see a flag in the upper right portion of the image, near the building. The flag appears to be **blue and white**.\n\nHowever, this option is not available in",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "61": {
+    "raw": "# Answer\n\nLooking at the image, I can see a small dog on the left side of the frame near the man in the black shirt. The dog appears to be **white** in color.\n\n**(A)**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "59": {
+    "raw": "I don't see a cyclist with a bag visible in this image. The image shows a street scene with buildings, cars, bare trees, and street infrastructure, but no cyclist with a bag is apparent in the photograph.\n\nWithout being able to identify the object in question, I cannot accurately answer this question based on the",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "62": {
+    "raw": "I don't see a motorcycle clearly visible in this image. The image shows a large institutional building complex with red roofs and cream/beige colored walls, with some vehicles parked in front including what appears to be cars and a bus, but I cannot definitively identify a motorcycle or determine its color with certainty",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "64": {
+    "raw": "Looking at the child visible in the image on the right side of the street, the child appears to have curly hair.\n\n**(A) curly hair**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "65": {
+    "raw": "The answer is **(B) yellow**.\n\nThe broom (or scooter) in the image has a yellow frame.",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "67": {
+    "raw": "(D) yellow",
+    "pred": "D",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "68": {
+    "raw": "Looking at the flag visible on the right side of the image on one of the buildings, it appears to be:\n\n**(A) white**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "73": {
+    "raw": "(B) red",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "71": {
+    "raw": "Looking at the image, I can see a small figure in the sky above the water that appears to be a paraglider. The paraglider has a **red** canopy/parachute.\n\nThe answer is **(D) red**.",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "66": {
+    "raw": "# Answer\n\nLooking at the image, the distinctive bucket/container structure in the center-right of the plaza has an **orange body**.\n\nHowever, since orange is not among the given options and the closest match would be **(D) red**, the answer is:\n\n**(D)**",
+    "pred": "D",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "69": {
+    "raw": "The question asks about people in \"the oil painting.\" Looking at the wall decorations in this daycare/kindergarten classroom, there are illustrations of cartoon characters (appearing to be Miffy/bunny characters) on the blue wall. These are not oil paintings but rather wall decals/murals.",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "74": {
+    "raw": "(A)",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "75": {
+    "raw": "(B) white",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "70": {
+    "raw": "I don't see a dog in this image. The image shows an archaeological site with excavated trenches, a grassy field, a modern building/caf\u00e9 in the background, trees, and residential buildings. There is no visible dog in the photograph.\n\nHowever, since I must choose from the given options and no",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "72": {
+    "raw": "I don't see a woman or a dress clearly visible in this image. The image shows a forest path with tall pine trees and various colored markings (paint marks) on the tree trunks - including purple, red, yellow, and other colors - which appear to be trail markers. There are a few people",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "77": {
+    "raw": "(A)",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "76": {
+    "raw": "I don't see an umbrella in this image. The image shows the Grand Palace in Bangkok, Thailand, with its distinctive golden spires, white and gold architecture, manicured gardens, and topiary trees. There is no umbrella visible in the photograph.\n\nHowever, if I must choose from the given",
+    "pred": "D",
+    "label": "D",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "78": {
+    "raw": "I don't see a clearly visible watch in this image that would allow me to definitively determine its color. The image shows an elephant interacting with people at what appears to be a street market or fair in Thailand, but I cannot identify a watch with sufficient clarity to answer this question accurately.\n\nHowever, if I",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "79": {
+    "raw": "(B) red",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "80": {
+    "raw": "# Answer\n\nLooking at the image, I can see a person on the right side holding a flute. The flute appears to be **yellow** in color.\n\n**(C) yellow**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "81": {
+    "raw": "(A) red\n\nThe flag visible in the image on the left side of the building appears to be red (with white stripes, which is characteristic of the American flag).",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "82": {
+    "raw": "I don't see a soda can in this image. The image shows a monument statue in what appears to be a European town square with historic buildings and flags in the background. There is no visible soda can that I can identify.\n\nHowever, if this is a trick question or there's a detail I'm",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "84": {
+    "raw": "Looking at the image, I can see a straw hat displayed on the left side of the street (near the \"Al Frond\" shop). The straw appears to be **red** in color.\n\nThe answer is **(B) red**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "88": {
+    "raw": "(C) purple",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "85": {
+    "raw": "# Answer\n\nLooking at the bus visible on the winding mountain road in the image, I can see it has a **blue** stripe or coloring on its side.\n\nThe answer is **(A) blue**",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "86": {
+    "raw": "I don't see a trash can clearly visible in this image of the palace complex. The image shows a grand yellow palazzo with a clock tower, surrounded by manicured grounds, bare trees, and lamp posts. While there may be small objects in the plaza area, I cannot definitively identify a trash can or determine",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "90": {
+    "raw": "(C) yellow\n\nThe truck in the image is yellow/blue (appearing to be a yellow and blue colored vehicle in the middle lane).",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "91": {
+    "raw": "(B) yellow",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "89": {
+    "raw": "# Answer\n\nLooking at the image, I can see an electric rickshaw (tuk-tuk style vehicle) on the street in the foreground. The vehicle appears to be **yellow** in color.\n\nThe answer is **(D) yellow**",
+    "pred": "D",
+    "label": "D",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "87": {
+    "raw": "# Answer\n\nLooking at the bronze sculptures on the monument, the soldiers depicted are wearing **blue** gloves/uniforms with blue accents visible on their hands and clothing.\n\nThe answer is **(C) blue**.",
+    "pred": "C",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "83": {
+    "raw": "I don't see any handbag visible in this image. The image shows a historic Orthodox monastery or church complex with white stone buildings, red tile roofs, decorated arches with religious iconography, and lush green vegetation surrounding it. There are no handbags visible in the courtyard or elsewhere in the",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "96": {
+    "raw": "C",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "92": {
+    "raw": "I don't see a messenger bag clearly visible in this image. The photo shows a striking modern spherical building with metallic riveted panels, situated in what appears to be an urban area with surrounding architecture, bicycles parked at the base, and a vehicle nearby. However, I cannot identify a messenger bag distinct",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "93": {
+    "raw": "Looking at the image, I can see a logo sign on the building that appears to be for a bank. The helmet in the logo is predominantly **red** with some blue accents.\n\nThe answer is **(D) red**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "97": {
+    "raw": "B",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "95": {
+    "raw": "Looking at the woman in the foreground wearing the white sleeveless top and red skirt, I can see she's wearing a watch with a **blue** watchband on her wrist.\n\nThe answer is **(B) blue**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "94": {
+    "raw": "Looking at the image, I can see a person on the right side of the photo wearing a backpack. The backpack appears to be **black**.\n\nThe answer is **(B) black**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "98": {
+    "raw": "(B) three colors\n\nThe flag visible in the image is the Russian flag, which has three horizontal stripes of white, blue, and red.",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "102": {
+    "raw": "(C) black",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "104": {
+    "raw": "(B) green",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "101": {
+    "raw": "(B) red and white",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "105": {
+    "raw": "The color of the bottle cap on the green banker's lamps is **black**.\n\nThe answer is **(B)**.",
+    "pred": "B",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "99": {
+    "raw": "I don't see a dog in this image. The image shows a Mediterranean beach scene with colorful buildings, thatched umbrellas, boats, and coastal landscape. There is no visible dog in the photograph.\n\nHowever, since I must choose from the given options, I cannot accurately answer this question as aske",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "103": {
+    "raw": "(B) silver",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "100": {
+    "raw": "I'm looking at the image to identify a woman with a handbag on the right side of the photograph.\n\nI can see a person on the right side of the image, but the resolution and distance make it difficult to clearly discern the specific color of a handbag with certainty.\n\nHowever,",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "107": {
+    "raw": "(A) green",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "108": {
+    "raw": "(C) blue",
+    "pred": "C",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "106": {
+    "raw": "I can see the younger woman on the left has her hair pulled back, and looking at her ear, I can see what appears to be a silver-colored earring.\n\nThe answer is **(C) silver**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "112": {
+    "raw": "(D)",
+    "pred": "D",
+    "label": "D",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "113": {
+    "raw": "(A) green",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "114": {
+    "raw": "(C) pink",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "117": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "115": {
+    "raw": "(A) right",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "110": {
+    "raw": "# Analysis\n\nLooking at the dome of the building, I can see it has a dark-colored dome/cupola on top.\n\nThe answer is **(A) black**",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "109": {
+    "raw": "I don't see any tablecloth visible in this image. The image shows a beautiful historic theater building with cream/beige colored stone facade, green copper domes, and ornate architectural details. There's a paved courtyard in front and green grass to the side, but no tablecloth is visible",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "118": {
+    "raw": "(A) left\n\nThe motorcycle is on the left side of the dog in this image.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "119": {
+    "raw": "(A) right",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "121": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "111": {
+    "raw": "(B) blue and yellow",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "122": {
+    "raw": "(A) above",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "116": {
+    "raw": "I don't see a red car or a police car in this image. The image shows Schlossplatz (Palace Square) in Stuttgart, Germany, featuring a large monument with a tall column topped with a green statue, surrounded by neoclassical palace buildings and a green lawn with people. There are no",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "120": {
+    "raw": "(B) right",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "125": {
+    "raw": "(B) above",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "126": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "128": {
+    "raw": "B",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "124": {
+    "raw": "I don't see a dog in this image. The image shows a Buddhist temple courtyard with red umbrellas, colorful fabric strips, a golden chedi (stupa) in the center, traditional buildings with tiered roofs, and palm trees. There is no visible dog on either the left or right",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "127": {
+    "raw": "I need to locate the seesaw and the red vehicle in the image, then determine their relative positions.\n\nLooking at the image:\n- I can see a red-roofed house/building on the left side of the image\n- On the right side of the image, I can see what appears",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "131": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "123": {
+    "raw": "# Analysis\n\nLooking at the image:\n- The purple umbrella is held by a person on the **left side** of the image\n- The orange luggage is being held by a person on the **right side** of the image, near the center-right area\n\nTherefore, the orange luggage is",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "133": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "130": {
+    "raw": "I don't see a dog in this image. The image shows two people stand-up paddle boarding (SUP) on a river with trees in the background. One person is on the left wearing a blue shirt and red shorts, and another person is on the right wearing a green shirt and cap. Both are holding",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "129": {
+    "raw": "I need to identify the cyclist and the woman with a handbag in the image, then determine their relative positions.\n\nLooking at the image, I can see a person in dark clothing standing in the plaza area. On the left side of the image, there appears to be a statue/monument on a pedestal",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "132": {
+    "raw": "Looking at the image, I can see a soccer ball on the field near the goalkeeper in the yellow shirt on the left side of the image. The water dispenser (if referring to typical field equipment) would be elsewhere, but examining the positioning of the visible soccer ball relative to the left goal area, the ball appears",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "137": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "138": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "134": {
+    "raw": "I don't see a black chair in this image. The image shows a public square or plaza with a dark statue of a figure holding a pole, surrounded by brick buildings, trees, street lamps, and paved areas. There is a green trash bin visible in the background, but there is no black chair to",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "135": {
+    "raw": "Looking at the left side of the image where people can be seen in the background near the grassy area, I need to identify the relative positions of a person in white trousers and a person in blue.\n\nExamining the figures on the left side of the beach, the person in white trousers appears",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "142": {
+    "raw": "(A) right",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "139": {
+    "raw": "I need to locate a blue truck and a white vehicle in this aerial image of what appears to be a mountainous settlement.\n\nLooking at the image, I can see various buildings and structures scattered across a hillside. In the lower left portion of the image, there appears to be a construction or industrial area with large",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "136": {
+    "raw": "I don't see a dog visible in this image. The image shows a canal scene with buildings, trees, boats, and a barge, but I cannot identify a dog on either side of the river/canal.\n\nHowever, if I must choose from the given options based on what is visible, I cannot accurately",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "140": {
+    "raw": "Looking at the image, I can see a red bucket and an orange plunger on the left side of the yellow house.\n\nThe bucket is on the **left** side of the plunger.\n\nThe answer is **(B) left**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "143": {
+    "raw": "Looking at the image, I need to locate the man with a yellow cap and determine his position relative to the lamp post on the left side of the image.\n\nScanning the left area near the lamp post, I can see a person wearing a yellow cap on the **left** side of the lamp post.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "144": {
+    "raw": "Looking at the image, I need to locate the green handbag and the blue umbrella, then determine their relative positions.\n\nI can see a person with a green handbag on the left side of the image, and there's a blue umbrella being held by someone in the center-right area of",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "141": {
+    "raw": "I don't see a green statue or a white statue clearly visible in this image. The photograph shows a grand Haussmann-style palace or mansion with ornate architecture, mansard roofs, and a beautiful flower garden in the foreground. There are decorative urns/planters visible, but I",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "146": {
+    "raw": "# Answer: (B) right\n\nThe light switch is located on the right side of the towel holder/rail on the wall.",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "148": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "147": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "145": {
+    "raw": "I don't see a dog or a shopping cart in this image. The image shows a street scene with cars, buildings, and shops. Without the presence of a dog, I cannot determine the spatial relationship you're asking about.\n\nIf you're asking about a different image or if there are elements I'm missing,",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "151": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "149": {
+    "raw": "(B) right\n\nThe yellow trash can is positioned to the right side of the motorcycle that is parked on the street.",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "152": {
+    "raw": "# Answer: (B) left\n\nThe green bowl is positioned on the left side of the faucet in the image.",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "155": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "150": {
+    "raw": "I don't see a suitcase in this image. The image shows a waterfront area with kayaks on the water, buildings, people, and recreational activities. There's no visible suitcase on either side of the river/canal.\n\nCould you please clarify what you're referring to, or check",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "160": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "154": {
+    "raw": "# Answer\n\nLooking at the image, I can see a red pillar box (British postbox) on the left side of the street among the crowd of people.\n\nThe answer is **(B) left.**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "157": {
+    "raw": "I don't see a person on a horse in this image. The image shows a beach scene with tall buildings in the background, colorful amusement park rides and attractions on the sand, and some people walking on the beach. There is no visible Ferris wheel (\"sky wheel\") or person on a horse",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "159": {
+    "raw": "I don't see a motorcycle in this image. The image shows a charming Mediterranean street scene with white-washed buildings, traditional architecture, flower planters, and what appears to be a church with domes in the background. There is no motorcycle visible on either side of the street.\n\nIf you're asking",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "158": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "153": {
+    "raw": "I'm looking at this aerial photograph of what appears to be Pyongyang, North Korea, showing a large central plaza surrounded by buildings and a river in the background.\n\nHowever, I cannot clearly identify a white truck and a red truck in this image to determine their relative positions. The image shows urban architecture,",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "161": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "165": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "163": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "164": {
+    "raw": "(B) right",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "166": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "167": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "168": {
+    "raw": "I don't see a dog in this image. The image shows a street scene in what appears to be Southeast Asia with a child in a yellow shirt walking on a dirt road, various vehicles, buildings, and shops, but no visible dog or blue bicycle.\n\nCould you please clarify your question or verify if you",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "162": {
+    "raw": "I don't see a woman with a backpack or a person with a beanie in this image. The image shows a castle on a hilltop with stone architecture, surrounded by trees, with a peach-colored building and a bus in the foreground at the base of the hill.\n\nSince I cannot",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "173": {
+    "raw": "(A) left",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "171": {
+    "raw": "Looking at the image, I can see a blue umbrella in the foreground on the left side of the image, and there appears to be a vehicle (truck) on the right side of it.\n\nThe answer is **(A) right**.",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "170": {
+    "raw": "I don't see a dog in this image. The image shows a Japanese railway station (Tobu Nikko Station based on the signage) with people crossing at a crosswalk, but there is no visible dog on either side of the crosswalk.\n\nIf you're asking about a specific element",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "169": {
+    "raw": "I don't see a guitar or keyboard visible in this image. The image shows an auditorium or theater interior with wooden architecture, multiple balcony levels, rows of black seats facing a stage with a projection screen, and professional lighting equipment. There is no guitar or keyboard visible on either side.\n\nI cannot",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "156": {
+    "raw": "I don't see a baby carriage or a cone in this image. The image shows a large tree with a protective fence around it in an open field or park setting, with blue sky and clouds above. \n\nWithout being able to identify the objects mentioned in the question, I cannot accurately answer which side the baby",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "172": {
+    "raw": "I don't see a wagon or steel ladder in this image. The image shows a lakeside recreational facility with a modern building featuring white steps/bleachers, people swimming and on paddle boards in the water, and a forested hillside in the background. There is no wagon visible in the scene.\n\nThe",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "176": {
+    "raw": "Looking at the image, I can see a folded chair on the left side of the covered walkway. The broom appears to be positioned to the **left** of the folded chair.\n\n**(B) left**",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "175": {
+    "raw": "Looking at the image, I need to locate the purple umbrella and the green surfboard to determine their relative positions.\n\nI can see a green surfboard being held by someone in the water/shallow area on the right side of the beach. The purple umbrella appears to be among the tan/beige umb",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "181": {
+    "raw": "(A) below",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "177": {
+    "raw": "I don't see a soccer ball in this image. The image shows a public park or plaza with people walking around, benches, trees in autumn colors, and a clear blue sky. There is no visible soccer ball on either side of any bench.\n\nIf you're asking about a specific object that should be in",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "179": {
+    "raw": "# Answer\n\nLooking at the image, the cyclist on the left side of the frame has a bucket that appears to be positioned on the **left** side of the tricycle/vehicle.\n\n**(B) left**",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "182": {
+    "raw": "(B) silver vehicle",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "174": {
+    "raw": "Looking at the image, the blue slide is on the **right** side of the life buoy (the white circular object on the beach).\n\nThe answer is **(B) right**.",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "185": {
+    "raw": "(B) right",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "178": {
+    "raw": "I don't see a baby carriage or a cyclist visible in this image. The photo shows a large open green square or park area with bare trees and historic brick buildings in the background. There are a few people scattered across the lawn, but I cannot identify a specific baby carriage or cyclist to determine their relative positions",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "187": {
+    "raw": "(B) right",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "183": {
+    "raw": "(A)",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "186": {
+    "raw": "(A) right\n\nThe worker on the left is wearing a blue mask, and the worker on the right is wearing a black mask. Therefore, the blue mask is on the right side relative to the black mask from the viewer's perspective.",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "184": {
+    "raw": "I don't see a clear scooter or cyclist in this image. The image shows a beautiful Mediterranean piazza (square) with a white church building in the center, yellow and beige buildings on either side, scattered tourists and visitors, and mature trees. While there are some people visible in the scene, I",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "188": {
+    "raw": "# Analysis\n\nLooking at the beach in the image, I can see several umbrellas on the sand below the cliff. Examining their positions carefully:\n\n- There is a yellow umbrella on the left side of the beach area\n- There is a pink umbrella positioned to the right of the yellow umbrella",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "relative_position"
+  },
+  "190": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "180": {
+    "raw": "(B) left",
+    "pred": "B",
+    "label": "A",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "189": {
+    "raw": "I'm looking at the image carefully, but I don't see a red suitcase or a red stool visible in this photograph. The image shows a street scene in what appears to be India with auto-rickshaws, colonial-style buildings, cars, and pedestrians, but I cannot identify the specific",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "relative_position"
+  },
+  "1": {
+    "raw": "(D) white",
+    "pred": "D",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "0": {
+    "raw": "(A) rubber\n\nThe glove appears to be blue latex or rubber material, commonly used in food preparation and handling for hygiene purposes.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "3": {
+    "raw": "# Answer\n\nLooking at the woman in the image on the right side of the path, I can see she is wearing a **red scarf**.\n\n**(B) red**",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "2": {
+    "raw": "The answer is **(A) dove**.\n\nLooking at the poster on the left side of the church building, it appears to show a dove, which is a common Christian religious symbol representing peace and the Holy Spirit.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "4": {
+    "raw": "(A)",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "5": {
+    "raw": "(C) black",
+    "pred": "C",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "6": {
+    "raw": "Looking at the image, I can see candles on the decorated tables in the background. The candles visible are **yellow** in color.\n\nThe answer is **(B) yellow**.",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "7": {
+    "raw": "(A) polychromatic\n\nThe Apple logo on the black briefcase in the image appears to have multiple colors, which makes it polychromatic.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "8": {
+    "raw": "Looking at the image, I can see a plastic stool on the right side of the image near the buildings with the red lanterns. The stool appears to be **blue** in color.\n\nThe answer is **(B) blue**.",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "10": {
+    "raw": "(C) yellow",
+    "pred": "C",
+    "label": "C",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "9": {
+    "raw": "Looking at the image, I can see a white tissue box visible in the windshield area of the MAN truck.\n\nThe answer is **(B) white**.",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "11": {
+    "raw": "I'm looking at the image carefully, but I cannot clearly identify a woman or her shirt color with certainty. The image shows a scenic landscape with a treehouse-like structure on the left, mountains, and clouds, but the person visible appears to be quite distant or the details are not clear enough for me to",
+    "pred": "A",
+    "label": "B",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "13": {
+    "raw": "(D) silver",
+    "pred": "D",
+    "label": "A",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "12": {
+    "raw": "Looking at the image, I can see a person in the boat wearing slippers that appear to be pink in color.\n\nThe answer is **(D) pink**.",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "14": {
+    "raw": "# Answer\n\nLooking at the clock face on this iconic clock tower, the character shown is **Mickey Mouse**.\n\n**(B)**",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "16": {
+    "raw": "(B) pink",
+    "pred": "B",
+    "label": "B",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "15": {
+    "raw": "I don't see a suitcase in this image. The image shows the Trump World Tower building in New York City with its distinctive glass facade, entrance, and surrounding urban landscape. There is no visible suitcase in the photograph.\n\nHowever, since I must choose from the given options and there is no s",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "18": {
+    "raw": "Looking at the image, I can see vendors sitting on stools in the boats. The stools visible in the boats appear to be made of **wood**, which is a common and practical material for such items in traditional floating markets.\n\nThe answer is **(D) wood**.",
+    "pred": "A",
+    "label": "C",
+    "correct": false,
+    "category": "direct_attributes"
+  },
+  "19": {
+    "raw": "Looking at the image, I can see a bucket on the ground near the left side of the street. The bucket appears to be **white**.\n\nThe answer is **(A)**.",
+    "pred": "A",
+    "label": "A",
+    "correct": true,
+    "category": "direct_attributes"
+  },
+  "17": {
+    "raw": "I don't see a bicycle in this image. The image shows a nighttime street scene with various cars (yellow and black taxis, and other vehicles) parked along storefronts including \"The Rail Mall,\" \"Baby Kids Specialist Clubs,\" and \"Indian Banana Leaf Restaurant.\" There is",
+    "pred": "A",
+    "label": "D",
+    "correct": false,
+    "category": "direct_attributes"
+  }
+}

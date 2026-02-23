@@ -1,0 +1,3602 @@
+[
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00168.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00003.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00041.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00284.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00078.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00244.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00325.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00135.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00166.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00355.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00356.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "10",
+    "q_type": "count_cubes",
+    "n_cubes": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00360.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00159.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00116.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00080.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00315.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "11",
+    "q_type": "count_cubes",
+    "n_cubes": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00263.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "29",
+    "q_type": "count_cubes",
+    "n_cubes": 29,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00022.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00185.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00275.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00151.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00394.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "12",
+    "q_type": "count_cubes",
+    "n_cubes": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00175.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00187.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00000.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00042.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00267.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00307.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00027.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00304.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00216.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00119.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00395.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "11",
+    "q_type": "count_cubes",
+    "n_cubes": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00024.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00048.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00062.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00258.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00281.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00190.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00260.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "32",
+    "q_type": "count_cubes",
+    "n_cubes": 32,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00124.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00228.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00347.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00340.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00271.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00319.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00111.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00125.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00133.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00047.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00207.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00324.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00161.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00253.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00398.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00065.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00114.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00372.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "33",
+    "q_type": "count_cubes",
+    "n_cubes": 33,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00134.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00039.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00177.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00388.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00154.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00329.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00382.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "9",
+    "q_type": "count_cubes",
+    "n_cubes": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00296.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00214.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00273.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00323.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00287.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00276.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "33",
+    "q_type": "count_cubes",
+    "n_cubes": 33,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00328.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00070.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00046.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00038.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00221.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "9",
+    "q_type": "count_cubes",
+    "n_cubes": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00194.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00045.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00063.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00198.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00374.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00172.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00105.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00186.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00176.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00195.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00204.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00233.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00093.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00278.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00289.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00265.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00083.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00150.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00342.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00209.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00108.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00320.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00309.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "9",
+    "q_type": "count_cubes",
+    "n_cubes": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00056.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00016.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00131.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00157.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00179.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00293.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00322.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "10",
+    "q_type": "count_cubes",
+    "n_cubes": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00300.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "28",
+    "q_type": "count_cubes",
+    "n_cubes": 28,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00380.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00386.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "29",
+    "q_type": "count_cubes",
+    "n_cubes": 29,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00399.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00280.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00101.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00272.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "33",
+    "q_type": "count_cubes",
+    "n_cubes": 33,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00113.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00137.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00095.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00295.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00250.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00001.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00371.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00011.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00203.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "31",
+    "q_type": "count_cubes",
+    "n_cubes": 31,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00130.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00189.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00117.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00283.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00043.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00266.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00248.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00345.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00334.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00352.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "12",
+    "q_type": "count_cubes",
+    "n_cubes": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00029.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00354.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00238.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00152.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00231.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00236.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00346.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00332.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00396.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00163.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00349.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00303.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00311.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00050.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00006.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00377.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "8",
+    "q_type": "count_cubes",
+    "n_cubes": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00219.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00291.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00392.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00162.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00110.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00285.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00302.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00277.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00225.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00170.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00026.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00010.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00069.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00033.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00122.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00350.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "8",
+    "q_type": "count_cubes",
+    "n_cubes": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00232.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00171.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00270.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00106.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00359.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00088.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00009.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00202.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00144.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00351.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00126.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00060.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00182.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00169.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00220.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00393.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00052.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00242.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "11",
+    "q_type": "count_cubes",
+    "n_cubes": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00286.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00085.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00384.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00376.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "32",
+    "q_type": "count_cubes",
+    "n_cubes": 32,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00344.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00086.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00008.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00007.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00167.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00067.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00120.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00149.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00028.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00313.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "45",
+    "q_type": "count_cubes",
+    "n_cubes": 45,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00139.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00370.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00246.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00391.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00079.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00249.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "28",
+    "q_type": "count_cubes",
+    "n_cubes": 28,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00156.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00229.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00367.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00147.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00136.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00290.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "9",
+    "q_type": "count_cubes",
+    "n_cubes": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00073.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00040.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00240.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00326.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00337.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00099.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00064.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00212.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00074.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00210.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00057.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00364.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00084.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00138.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00153.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00013.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00059.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00127.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00030.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00025.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00076.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00318.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00378.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00321.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00020.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00369.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "34",
+    "q_type": "count_cubes",
+    "n_cubes": 34,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00018.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00223.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00096.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00160.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00109.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00112.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00264.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00205.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00035.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00218.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00143.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00282.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "10",
+    "q_type": "count_cubes",
+    "n_cubes": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00158.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00091.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00090.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00292.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00312.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00211.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00274.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "8",
+    "q_type": "count_cubes",
+    "n_cubes": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00298.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00373.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "10",
+    "q_type": "count_cubes",
+    "n_cubes": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00097.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00254.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00094.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00174.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00036.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00208.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00184.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00002.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00331.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00361.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00104.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00305.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "7",
+    "q_type": "count_cubes",
+    "n_cubes": 7,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00012.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00044.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00098.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00222.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00082.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00103.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00115.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00146.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00224.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00251.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00129.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00100.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00390.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00068.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00193.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00230.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "11",
+    "q_type": "count_cubes",
+    "n_cubes": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00055.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00164.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00314.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00308.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00191.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00226.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00037.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00019.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00058.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00128.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00031.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00339.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00215.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "33",
+    "q_type": "count_cubes",
+    "n_cubes": 33,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00196.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00338.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00053.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00121.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00306.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00316.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00389.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00255.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00375.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00049.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00118.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00348.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "28",
+    "q_type": "count_cubes",
+    "n_cubes": 28,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00015.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00023.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00327.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00206.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00299.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "13",
+    "q_type": "count_cubes",
+    "n_cubes": 13,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00343.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00363.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00383.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00165.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00066.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00132.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00269.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00259.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00294.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00092.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00310.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00241.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00192.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00247.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00034.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00201.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00362.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00142.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00353.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "12",
+    "q_type": "count_cubes",
+    "n_cubes": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00235.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00173.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00366.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00180.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00077.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00335.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00089.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00032.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00262.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "33",
+    "q_type": "count_cubes",
+    "n_cubes": 33,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00365.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00268.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "35",
+    "q_type": "count_cubes",
+    "n_cubes": 35,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00178.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00107.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00257.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00256.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00183.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00081.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00004.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00141.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00368.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00239.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00071.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00181.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00021.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00227.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00317.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00397.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00333.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00330.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00017.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00155.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00297.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "24",
+    "q_type": "count_cubes",
+    "n_cubes": 24,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00005.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00199.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00288.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "11",
+    "q_type": "count_cubes",
+    "n_cubes": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00061.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00234.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "22",
+    "q_type": "count_cubes",
+    "n_cubes": 22,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00145.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00014.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00075.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00217.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00213.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "26",
+    "q_type": "count_cubes",
+    "n_cubes": 26,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00237.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00054.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00357.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "16",
+    "q_type": "count_cubes",
+    "n_cubes": 16,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00197.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "B",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00200.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "19",
+    "q_type": "count_cubes",
+    "n_cubes": 19,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00140.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00385.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00188.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 8,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00252.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "21",
+    "q_type": "count_cubes",
+    "n_cubes": 21,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00301.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "38",
+    "q_type": "count_cubes",
+    "n_cubes": 38,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00051.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 11,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00341.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "20",
+    "q_type": "count_cubes",
+    "n_cubes": 20,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00387.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "25",
+    "q_type": "count_cubes",
+    "n_cubes": 25,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00148.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00245.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "23",
+    "q_type": "count_cubes",
+    "n_cubes": 23,
+    "split": "test",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00243.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "15",
+    "q_type": "count_cubes",
+    "n_cubes": 15,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00102.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "C",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00279.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "18",
+    "q_type": "count_cubes",
+    "n_cubes": 18,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00358.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "27",
+    "q_type": "count_cubes",
+    "n_cubes": 27,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00379.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "31",
+    "q_type": "count_cubes",
+    "n_cubes": 31,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00261.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "17",
+    "q_type": "count_cubes",
+    "n_cubes": 17,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00087.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00123.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "D",
+    "q_type": "which_matches",
+    "n_blocks": 9,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00336.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "14",
+    "q_type": "count_cubes",
+    "n_cubes": 14,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00381.png",
+    "question": "How many unit cubes make up this structure?",
+    "answer": "12",
+    "q_type": "count_cubes",
+    "n_cubes": 12,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/neuro_3d_shapes/images/00072.png",
+    "question": "Which option (A, B, C, or D) shows the same 3D shape as the Target, possibly viewed from a different angle?",
+    "answer": "A",
+    "q_type": "which_matches",
+    "n_blocks": 10,
+    "split": "train",
+    "source": "neuro_3d_shapes"
+  }
+]

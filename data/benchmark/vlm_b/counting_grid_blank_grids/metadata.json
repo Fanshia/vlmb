@@ -1,0 +1,2378 @@
+[
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06168.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06169.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06170.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06171.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06172.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06173.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06174.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06175.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06176.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06177.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06178.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06179.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,3",
+    "metadata": "{\"cells\": 9, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06180.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06181.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06182.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06183.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06184.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06185.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06186.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06187.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06188.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06189.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06190.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06191.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,3",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06192.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06193.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06194.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06195.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06196.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06197.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06198.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06199.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06200.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06201.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06202.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06203.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "3,4",
+    "metadata": "{\"cells\": 12, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06204.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06205.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06206.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06207.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06208.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06209.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06210.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06211.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06212.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06213.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06214.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06215.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,4",
+    "metadata": "{\"cells\": 16, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06216.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06217.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06218.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06219.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06220.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06221.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06222.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06223.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06224.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06225.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06226.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06227.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,4",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06228.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06229.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06230.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06231.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06232.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06233.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06234.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06235.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06236.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06237.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06238.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06239.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "4,5",
+    "metadata": "{\"cells\": 20, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06240.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06241.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06242.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06243.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06244.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06245.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06246.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06247.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06248.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06249.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06250.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06251.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,5",
+    "metadata": "{\"cells\": 25, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06252.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06253.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06254.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06255.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06256.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06257.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06258.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06259.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06260.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06261.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06262.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06263.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,5",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06264.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06265.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06266.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06267.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06268.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06269.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06270.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06271.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06272.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06273.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06274.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06275.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "5,6",
+    "metadata": "{\"cells\": 30, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06276.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06277.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06278.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06279.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06280.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06281.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06282.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06283.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06284.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06285.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06286.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06287.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,6",
+    "metadata": "{\"cells\": 36, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06288.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06289.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06290.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06291.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06292.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06293.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06294.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06295.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06296.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06297.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06298.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06299.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,6",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06300.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06301.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06302.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06303.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06304.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06305.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06306.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06307.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06308.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06309.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06310.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06311.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "6,7",
+    "metadata": "{\"cells\": 42, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06312.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06313.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06314.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06315.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06316.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06317.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06318.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06319.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06320.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06321.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06322.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06323.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,7",
+    "metadata": "{\"cells\": 49, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06324.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06325.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06326.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06327.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06328.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06329.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06330.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06331.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06332.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06333.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06334.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06335.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,7",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06336.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06337.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06338.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06339.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06340.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06341.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06342.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06343.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06344.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06345.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06346.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06347.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "7,8",
+    "metadata": "{\"cells\": 56, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06348.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06349.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06350.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06351.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06352.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06353.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06354.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06355.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06356.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06357.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06358.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06359.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,8",
+    "metadata": "{\"cells\": 64, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06360.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06361.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06362.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06363.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06364.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06365.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06366.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06367.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06368.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06369.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06370.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06371.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,8",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06372.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06373.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06374.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06375.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06376.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06377.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06378.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06379.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06380.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06381.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06382.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06383.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "8,9",
+    "metadata": "{\"cells\": 72, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06384.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06385.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06386.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06387.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06388.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06389.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06390.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06391.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06392.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06393.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06394.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06395.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,9",
+    "metadata": "{\"cells\": 81, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06396.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06397.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06398.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06399.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06400.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06401.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06402.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06403.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06404.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06405.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06406.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06407.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,9",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06408.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06409.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06410.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06411.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06412.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06413.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06414.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06415.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06416.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06417.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06418.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06419.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "9,10",
+    "metadata": "{\"cells\": 90, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06420.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06421.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"2000x2000\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06422.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06423.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"1250x1250\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06424.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06425.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"500x500\", \"linewidth\": 10}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06426.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06427.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"2000x2000\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06428.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06429.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"1250x1250\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06430.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "Count the number of rows and columns and answer with numbers in curly brackets. For example, rows={5} columns={6}",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/counting_grid_blank_grids/images/06431.png",
+    "task": "Counting Grid - Blank Grids",
+    "task_slug": "counting_grid_blank_grids",
+    "prompt": "How many rows and columns are in the table? Answer with only the numbers in a pair (row,column), e.g., (5,6).",
+    "groundtruth": "10,10",
+    "metadata": "{\"cells\": 100, \"image_size\": \"500x500\", \"linewidth\": 20}",
+    "split": "valid"
+  }
+]

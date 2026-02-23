@@ -1,0 +1,3479 @@
+[
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00165.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Background refresh",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Background refresh"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00137.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Night shift, True Tone",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Night shift",
+      "True Tone"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00157.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00198.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00142.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Notifications' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Background refresh"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00100.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Personal",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Personal",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00099.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'English' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "Spanish",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00171.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Notifications' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00028.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Compact view, Grammar suggestions, Show formatting, Auto-save drafts",
+    "all_labels": [
+      "Compact view",
+      "Grammar suggestions",
+      "Show formatting",
+      "Spell check",
+      "Auto-save drafts",
+      "Dark mode"
+    ],
+    "checked_labels": [
+      "Compact view",
+      "Grammar suggestions",
+      "Show formatting",
+      "Auto-save drafts"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00005.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Enable 2FA' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Remember device",
+      "Enable 2FA",
+      "Share analytics",
+      "Show online status"
+    ],
+    "checked_labels": [
+      "Remember device",
+      "Share analytics"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00197.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Notifications",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00003.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Enable 2FA, Show online status",
+    "all_labels": [
+      "Enable 2FA",
+      "Share analytics",
+      "Show online status",
+      "Remember device"
+    ],
+    "checked_labels": [
+      "Enable 2FA",
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00043.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Show online status' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Public profile",
+      "Show online status",
+      "Share analytics",
+      "Allow cookies",
+      "Remember device"
+    ],
+    "checked_labels": [
+      "Allow cookies",
+      "Remember device"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00074.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "High",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "selected_label": "High",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00071.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'English' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "German",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00102.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Express shipping (2-3 days)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)"
+    ],
+    "selected_label": "Express shipping (2-3 days)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00048.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Compact view' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Spell check",
+      "Dark mode",
+      "Auto-save drafts",
+      "Compact view",
+      "Show formatting"
+    ],
+    "checked_labels": [
+      "Compact view"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00144.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bluetooth' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Wi-Fi"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00125.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Business' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Business",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00176.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Location",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Location"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00161.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bluetooth' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00066.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Security alerts' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Receive email updates",
+      "Marketing offers",
+      "Security alerts",
+      "Weekly digest"
+    ],
+    "checked_labels": [
+      "Receive email updates",
+      "Marketing offers",
+      "Weekly digest"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00160.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Dark mode",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Dark mode"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00025.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Receive email updates' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Marketing offers",
+      "Security alerts",
+      "Receive email updates",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Security alerts",
+      "Receive email updates",
+      "Product news"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00174.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00044.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Enable 2FA' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Share analytics",
+      "Remember device",
+      "Allow cookies",
+      "Public profile",
+      "Enable 2FA",
+      "Show online status"
+    ],
+    "checked_labels": [
+      "Allow cookies",
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00009.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Show formatting, Auto-save drafts, Compact view, Grammar suggestions",
+    "all_labels": [
+      "Show formatting",
+      "Auto-save drafts",
+      "Dark mode",
+      "Compact view",
+      "Grammar suggestions",
+      "Spell check"
+    ],
+    "checked_labels": [
+      "Show formatting",
+      "Auto-save drafts",
+      "Compact view",
+      "Grammar suggestions"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00085.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Business",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Business",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00082.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "English",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "English",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00124.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Overnight delivery (1 day)' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "In-store pickup",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00195.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Night shift' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Auto-brightness"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00162.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Notifications, Auto-update",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Auto-update"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00149.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Background refresh' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00153.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Night shift",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00108.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00029.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Share analytics' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Show online status",
+      "Share analytics",
+      "Public profile",
+      "Allow cookies"
+    ],
+    "checked_labels": [
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00187.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Night shift' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "True Tone"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00151.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bold text' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00034.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Saturday' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Wednesday",
+      "Monday",
+      "Saturday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "checked_labels": [
+      "Wednesday",
+      "Monday",
+      "Thursday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00189.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'True Tone' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "True Tone"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00178.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Location",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Location"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00191.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Background refresh' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00150.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Dark mode' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00080.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Bank transfer' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Credit card",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00182.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00084.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Critical",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Critical",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00121.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Overnight delivery (1 day)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "Overnight delivery (1 day)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00110.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Express shipping (2-3 days)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)"
+    ],
+    "selected_label": "Express shipping (2-3 days)",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00109.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Express shipping (2-3 days)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "Express shipping (2-3 days)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00052.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Compact view, Dark mode",
+    "all_labels": [
+      "Compact view",
+      "Grammar suggestions",
+      "Dark mode",
+      "Auto-save drafts",
+      "Show formatting"
+    ],
+    "checked_labels": [
+      "Compact view",
+      "Dark mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00117.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Spanish",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "Spanish",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00050.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Thursday' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Thursday",
+      "Wednesday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "checked_labels": [
+      "Monday"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00022.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Receive email updates' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Weekly digest",
+      "Receive email updates",
+      "Security alerts",
+      "Product news",
+      "SMS notifications",
+      "Marketing offers"
+    ],
+    "checked_labels": [
+      "SMS notifications"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00001.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Weekly digest' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Marketing offers",
+      "Receive email updates",
+      "Security alerts",
+      "Product news",
+      "Weekly digest",
+      "SMS notifications"
+    ],
+    "checked_labels": [
+      "Marketing offers",
+      "Receive email updates",
+      "Security alerts",
+      "Product news",
+      "Weekly digest"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00047.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Show online status' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Share analytics",
+      "Public profile",
+      "Remember device",
+      "Show online status",
+      "Enable 2FA"
+    ],
+    "checked_labels": [
+      "Share analytics",
+      "Show online status",
+      "Enable 2FA"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00016.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Receive email updates' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Product news",
+      "Receive email updates",
+      "SMS notifications",
+      "Security alerts"
+    ],
+    "checked_labels": [
+      "SMS notifications"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00200.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Airplane mode"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00062.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Monday' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Monday",
+      "Friday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "checked_labels": [
+      "Friday",
+      "Tuesday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00040.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Share analytics",
+    "all_labels": [
+      "Remember device",
+      "Show online status",
+      "Enable 2FA",
+      "Share analytics"
+    ],
+    "checked_labels": [
+      "Share analytics"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00086.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Japanese' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "German",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00148.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Dark mode, Auto-brightness",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00055.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Thursday, Saturday, Wednesday, Friday",
+    "all_labels": [
+      "Tuesday",
+      "Thursday",
+      "Saturday",
+      "Wednesday",
+      "Friday",
+      "Monday"
+    ],
+    "checked_labels": [
+      "Thursday",
+      "Saturday",
+      "Wednesday",
+      "Friday"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00024.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Share analytics, Remember device, Show online status",
+    "all_labels": [
+      "Allow cookies",
+      "Share analytics",
+      "Remember device",
+      "Show online status"
+    ],
+    "checked_labels": [
+      "Share analytics",
+      "Remember device",
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00170.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-update' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00122.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Business",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00193.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Dark mode, Night shift",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00104.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Cryptocurrency",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Cryptocurrency",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00143.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Notifications' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Auto-update"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00087.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Business",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00075.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'High' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "selected_label": "Low",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00045.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Weekly digest' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "SMS notifications",
+      "Product news",
+      "Marketing offers",
+      "Weekly digest"
+    ],
+    "checked_labels": [
+      "Product news"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00186.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Notifications, Background refresh",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00130.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'German' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "French",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00145.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Bluetooth, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location",
+      "Do Not Disturb"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00126.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Personal",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Personal",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00088.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Low' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Low",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00073.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Standard shipping (5-7 days)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)"
+    ],
+    "selected_label": "Standard shipping (5-7 days)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00065.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Allow cookies' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Share analytics",
+      "Allow cookies",
+      "Enable 2FA",
+      "Public profile",
+      "Show online status",
+      "Remember device"
+    ],
+    "checked_labels": [
+      "Share analytics",
+      "Enable 2FA"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00103.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Business",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00068.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Low' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "selected_label": "Medium",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00076.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Spanish",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "Spanish",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00063.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Public profile' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Enable 2FA",
+      "Show online status",
+      "Share analytics",
+      "Remember device",
+      "Public profile"
+    ],
+    "checked_labels": [
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00172.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00008.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Thursday, Tuesday, Monday, Saturday, Friday",
+    "all_labels": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Monday",
+      "Saturday",
+      "Friday"
+    ],
+    "checked_labels": [
+      "Thursday",
+      "Tuesday",
+      "Monday",
+      "Saturday",
+      "Friday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00058.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Monday' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Monday",
+      "Wednesday"
+    ],
+    "checked_labels": [
+      "Thursday",
+      "Saturday",
+      "Wednesday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00175.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "iCloud sync",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "iCloud sync"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00127.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Cryptocurrency' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "PayPal",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00053.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Show online status, Share analytics, Public profile, Enable 2FA, Remember device",
+    "all_labels": [
+      "Show online status",
+      "Share analytics",
+      "Public profile",
+      "Allow cookies",
+      "Enable 2FA",
+      "Remember device"
+    ],
+    "checked_labels": [
+      "Show online status",
+      "Share analytics",
+      "Public profile",
+      "Enable 2FA",
+      "Remember device"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00092.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Business' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00139.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Dark mode' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00015.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Saturday",
+    "all_labels": [
+      "Tuesday",
+      "Saturday",
+      "Monday",
+      "Friday"
+    ],
+    "checked_labels": [
+      "Saturday"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00038.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Wednesday' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Thursday",
+      "Wednesday",
+      "Tuesday",
+      "Monday",
+      "Saturday"
+    ],
+    "checked_labels": [
+      "Thursday",
+      "Wednesday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00030.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Security alerts' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Security alerts",
+      "Product news",
+      "SMS notifications",
+      "Marketing offers",
+      "Receive email updates"
+    ],
+    "checked_labels": [
+      "SMS notifications"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00116.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Critical",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Critical",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00014.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Compact view, Show formatting, Auto-save drafts",
+    "all_labels": [
+      "Dark mode",
+      "Compact view",
+      "Show formatting",
+      "Auto-save drafts",
+      "Grammar suggestions"
+    ],
+    "checked_labels": [
+      "Compact view",
+      "Show formatting",
+      "Auto-save drafts"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00054.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Marketing offers' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Receive email updates",
+      "Weekly digest",
+      "Marketing offers",
+      "Security alerts",
+      "SMS notifications",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Receive email updates",
+      "Weekly digest",
+      "Marketing offers",
+      "SMS notifications",
+      "Product news"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00067.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Spanish' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00077.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "German",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "German",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00185.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'iCloud sync' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00070.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Bank transfer' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Cryptocurrency",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00019.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'SMS notifications' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "SMS notifications",
+      "Product news",
+      "Marketing offers",
+      "Receive email updates"
+    ],
+    "checked_labels": [
+      "Product news",
+      "Receive email updates"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00027.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Remember device, Allow cookies, Share analytics",
+    "all_labels": [
+      "Enable 2FA",
+      "Remember device",
+      "Allow cookies",
+      "Show online status",
+      "Share analytics",
+      "Public profile"
+    ],
+    "checked_labels": [
+      "Remember device",
+      "Allow cookies",
+      "Share analytics"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00032.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Spell check' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Spell check",
+      "Show formatting",
+      "Auto-save drafts",
+      "Dark mode"
+    ],
+    "checked_labels": [
+      "Spell check",
+      "Show formatting",
+      "Auto-save drafts"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00002.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Share analytics",
+    "all_labels": [
+      "Remember device",
+      "Share analytics",
+      "Allow cookies",
+      "Show online status"
+    ],
+    "checked_labels": [
+      "Share analytics"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00010.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Wednesday' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Wednesday",
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "checked_labels": [
+      "Wednesday",
+      "Monday",
+      "Saturday"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00000.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Product news",
+    "all_labels": [
+      "Product news",
+      "Weekly digest",
+      "SMS notifications",
+      "Receive email updates"
+    ],
+    "checked_labels": [
+      "Product news"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00078.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'English' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "German",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00129.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Enterprise",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Enterprise",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00179.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00090.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "French",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00167.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Airplane mode, Location",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Airplane mode",
+      "Location"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00169.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00155.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Night shift' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00140.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00133.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00138.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Bluetooth, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00036.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Product news",
+    "all_labels": [
+      "Security alerts",
+      "SMS notifications",
+      "Weekly digest",
+      "Receive email updates",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Product news"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00004.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Receive email updates, SMS notifications",
+    "all_labels": [
+      "Receive email updates",
+      "Security alerts",
+      "Weekly digest",
+      "Marketing offers",
+      "SMS notifications"
+    ],
+    "checked_labels": [
+      "Receive email updates",
+      "SMS notifications"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00017.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Share analytics, Remember device, Allow cookies, Enable 2FA",
+    "all_labels": [
+      "Share analytics",
+      "Remember device",
+      "Public profile",
+      "Allow cookies",
+      "Show online status",
+      "Enable 2FA"
+    ],
+    "checked_labels": [
+      "Share analytics",
+      "Remember device",
+      "Allow cookies",
+      "Enable 2FA"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00018.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Allow cookies",
+    "all_labels": [
+      "Share analytics",
+      "Show online status",
+      "Enable 2FA",
+      "Allow cookies",
+      "Public profile"
+    ],
+    "checked_labels": [
+      "Allow cookies"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00192.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Night shift, Bold text",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Night shift",
+      "Bold text"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00190.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Background refresh' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Background refresh"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00083.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'High' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Critical",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00091.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Cryptocurrency",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Cryptocurrency",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00164.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Auto-brightness",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Auto-brightness"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00012.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Weekly digest, Marketing offers",
+    "all_labels": [
+      "Weekly digest",
+      "Marketing offers",
+      "Receive email updates",
+      "Security alerts",
+      "SMS notifications",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Weekly digest",
+      "Marketing offers"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00119.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Critical' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "High",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00081.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Credit card",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Credit card",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00007.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Auto-save drafts' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Grammar suggestions",
+      "Show formatting",
+      "Compact view",
+      "Auto-save drafts"
+    ],
+    "checked_labels": [
+      "Compact view"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00057.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Allow cookies, Show online status",
+    "all_labels": [
+      "Allow cookies",
+      "Show online status",
+      "Public profile",
+      "Share analytics",
+      "Enable 2FA"
+    ],
+    "checked_labels": [
+      "Allow cookies",
+      "Show online status"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00134.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Notifications, Background refresh, Auto-update",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00020.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Saturday, Thursday, Wednesday, Tuesday",
+    "all_labels": [
+      "Monday",
+      "Saturday",
+      "Friday",
+      "Thursday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "checked_labels": [
+      "Saturday",
+      "Thursday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00098.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "In-store pickup",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "In-store pickup",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00183.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Bluetooth",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location",
+      "Do Not Disturb"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00181.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Do Not Disturb",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location",
+      "Do Not Disturb"
+    ],
+    "on_labels": [
+      "Do Not Disturb"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00166.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bluetooth' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Bluetooth"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00101.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00199.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Auto-brightness",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Auto-brightness"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00106.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "English",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "English",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00006.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Show online status' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Show online status",
+      "Enable 2FA",
+      "Remember device",
+      "Allow cookies",
+      "Public profile",
+      "Share analytics"
+    ],
+    "checked_labels": [
+      "Enable 2FA",
+      "Remember device",
+      "Allow cookies",
+      "Public profile"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00089.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00147.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00056.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'SMS notifications' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Marketing offers",
+      "SMS notifications",
+      "Product news",
+      "Weekly digest",
+      "Security alerts"
+    ],
+    "checked_labels": [
+      "Marketing offers",
+      "SMS notifications",
+      "Weekly digest"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00023.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Receive email updates, SMS notifications, Marketing offers, Product news, Security alerts",
+    "all_labels": [
+      "Receive email updates",
+      "SMS notifications",
+      "Marketing offers",
+      "Product news",
+      "Weekly digest",
+      "Security alerts"
+    ],
+    "checked_labels": [
+      "Receive email updates",
+      "SMS notifications",
+      "Marketing offers",
+      "Product news",
+      "Security alerts"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00111.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'PayPal' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Bank transfer",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00037.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Grammar suggestions",
+    "all_labels": [
+      "Show formatting",
+      "Auto-save drafts",
+      "Grammar suggestions",
+      "Compact view",
+      "Spell check"
+    ],
+    "checked_labels": [
+      "Grammar suggestions"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00131.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Overnight delivery (1 day)' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "Standard shipping (5-7 days)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00115.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'French' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "selected_label": "Spanish",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00069.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Business' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00163.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-update' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Background refresh"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00021.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Auto-save drafts' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Auto-save drafts",
+      "Show formatting",
+      "Grammar suggestions",
+      "Spell check",
+      "Dark mode"
+    ],
+    "checked_labels": [
+      "Auto-save drafts",
+      "Grammar suggestions",
+      "Spell check",
+      "Dark mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00168.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Wi-Fi' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00031.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Show online status, Enable 2FA, Public profile",
+    "all_labels": [
+      "Show online status",
+      "Remember device",
+      "Enable 2FA",
+      "Public profile"
+    ],
+    "checked_labels": [
+      "Show online status",
+      "Enable 2FA",
+      "Public profile"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00132.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Medium' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "High",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00026.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Weekly digest, SMS notifications, Marketing offers",
+    "all_labels": [
+      "Weekly digest",
+      "Product news",
+      "SMS notifications",
+      "Marketing offers"
+    ],
+    "checked_labels": [
+      "Weekly digest",
+      "SMS notifications",
+      "Marketing offers"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00141.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Wi-Fi, Airplane mode",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Airplane mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00095.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Critical' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Medium",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00123.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Medium",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Medium",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00013.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Marketing offers",
+    "all_labels": [
+      "Product news",
+      "Marketing offers",
+      "Receive email updates",
+      "Weekly digest"
+    ],
+    "checked_labels": [
+      "Marketing offers"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00064.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Allow cookies' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Remember device",
+      "Enable 2FA",
+      "Share analytics",
+      "Allow cookies"
+    ],
+    "checked_labels": [
+      "Enable 2FA",
+      "Share analytics",
+      "Allow cookies"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00035.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Weekly digest, Product news",
+    "all_labels": [
+      "Security alerts",
+      "Marketing offers",
+      "Weekly digest",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Weekly digest",
+      "Product news"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00154.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Background refresh' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Background refresh"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00051.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'SMS notifications' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "SMS notifications",
+      "Product news",
+      "Receive email updates",
+      "Weekly digest"
+    ],
+    "checked_labels": [
+      "Product news"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00194.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bluetooth' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location"
+    ],
+    "on_labels": [
+      "Location"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00107.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Business",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Business",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00135.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Dark mode' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "True Tone",
+      "Bold text"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00128.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Credit card' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Credit card",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00097.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Business' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise"
+    ],
+    "selected_label": "Enterprise",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00180.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Notifications' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Background refresh",
+      "Auto-update"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00118.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Spanish' selected?",
+    "answer": "no",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "selected_label": "English",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00188.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Do Not Disturb",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode",
+      "Location",
+      "Do Not Disturb"
+    ],
+    "on_labels": [
+      "Do Not Disturb"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00146.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Bluetooth' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Airplane mode"
+    ],
+    "on_labels": [
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00094.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Overnight delivery (1 day)",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "Overnight delivery (1 day)",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00049.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Show formatting, Compact view",
+    "all_labels": [
+      "Grammar suggestions",
+      "Show formatting",
+      "Compact view",
+      "Auto-save drafts"
+    ],
+    "checked_labels": [
+      "Show formatting",
+      "Compact view"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00120.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Bank transfer",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer"
+    ],
+    "selected_label": "Bank transfer",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00079.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Non-profit",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Non-profit",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00061.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Dark mode' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Auto-save drafts",
+      "Dark mode",
+      "Spell check",
+      "Show formatting",
+      "Compact view"
+    ],
+    "checked_labels": [
+      "Compact view"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00136.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-brightness' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00059.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Public profile' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Public profile",
+      "Show online status",
+      "Allow cookies",
+      "Remember device",
+      "Share analytics"
+    ],
+    "checked_labels": [
+      "Show online status",
+      "Allow cookies",
+      "Remember device"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00114.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Personal' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Personal",
+      "Business",
+      "Enterprise",
+      "Non-profit"
+    ],
+    "selected_label": "Enterprise",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00072.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "French",
+    "all_labels": [
+      "English",
+      "Spanish",
+      "French",
+      "German",
+      "Japanese"
+    ],
+    "selected_label": "French",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00156.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Dark mode, Night shift",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift"
+    ],
+    "on_labels": [
+      "Dark mode",
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00113.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Medium' selected?",
+    "answer": "yes",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Medium",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00060.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Spell check' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Auto-save drafts",
+      "Dark mode",
+      "Spell check",
+      "Compact view",
+      "Grammar suggestions"
+    ],
+    "checked_labels": [
+      "Auto-save drafts",
+      "Spell check",
+      "Compact view",
+      "Grammar suggestions"
+    ],
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00173.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'True Tone' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone"
+    ],
+    "on_labels": [
+      "Dark mode"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00093.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Overnight delivery (1 day)' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Standard shipping (5-7 days)",
+      "Express shipping (2-3 days)",
+      "Overnight delivery (1 day)",
+      "In-store pickup"
+    ],
+    "selected_label": "In-store pickup",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00105.png",
+    "comp_type": "radio_group",
+    "q_type": "identify",
+    "question": "Which option is currently selected?",
+    "answer": "Bank transfer",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Bank transfer",
+    "split": "test"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00011.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Public profile, Enable 2FA",
+    "all_labels": [
+      "Remember device",
+      "Public profile",
+      "Enable 2FA",
+      "Allow cookies",
+      "Show online status",
+      "Share analytics"
+    ],
+    "checked_labels": [
+      "Public profile",
+      "Enable 2FA"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00112.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Low' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "selected_label": "Medium",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00184.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Auto-update, iCloud sync",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00042.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Receive email updates' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "SMS notifications",
+      "Product news",
+      "Marketing offers",
+      "Receive email updates",
+      "Weekly digest"
+    ],
+    "checked_labels": [
+      "Receive email updates"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00159.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Night shift",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Night shift"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00177.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'True Tone' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Dark mode",
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "on_labels": [
+      "Auto-brightness",
+      "Night shift",
+      "True Tone",
+      "Bold text"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00046.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Share analytics, Show online status, Public profile, Remember device, Allow cookies",
+    "all_labels": [
+      "Share analytics",
+      "Show online status",
+      "Enable 2FA",
+      "Public profile",
+      "Remember device",
+      "Allow cookies"
+    ],
+    "checked_labels": [
+      "Share analytics",
+      "Show online status",
+      "Public profile",
+      "Remember device",
+      "Allow cookies"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00041.png",
+    "comp_type": "checkbox_list",
+    "q_type": "list_all",
+    "question": "Which checkboxes are checked? List all checked items.",
+    "answer": "Marketing offers, Security alerts, SMS notifications, Weekly digest",
+    "all_labels": [
+      "Marketing offers",
+      "Security alerts",
+      "SMS notifications",
+      "Weekly digest",
+      "Product news"
+    ],
+    "checked_labels": [
+      "Marketing offers",
+      "Security alerts",
+      "SMS notifications",
+      "Weekly digest"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00039.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Wednesday' checkbox checked?",
+    "answer": "yes",
+    "all_labels": [
+      "Friday",
+      "Wednesday",
+      "Thursday",
+      "Tuesday",
+      "Saturday",
+      "Monday"
+    ],
+    "checked_labels": [
+      "Friday",
+      "Wednesday",
+      "Thursday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00096.png",
+    "comp_type": "radio_group",
+    "q_type": "specific",
+    "question": "Is 'Bank transfer' selected?",
+    "answer": "no",
+    "all_labels": [
+      "Credit card",
+      "PayPal",
+      "Bank transfer",
+      "Cryptocurrency"
+    ],
+    "selected_label": "Cryptocurrency",
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00152.png",
+    "comp_type": "toggle_panel",
+    "q_type": "list_all",
+    "question": "Which toggles are currently on? List all.",
+    "answer": "Background refresh, Auto-update",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Background refresh",
+      "Auto-update"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00033.png",
+    "comp_type": "checkbox_list",
+    "q_type": "specific",
+    "question": "Is the 'Tuesday' checkbox checked?",
+    "answer": "no",
+    "all_labels": [
+      "Thursday",
+      "Tuesday",
+      "Friday",
+      "Saturday"
+    ],
+    "checked_labels": [
+      "Thursday",
+      "Friday"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00158.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'Auto-update' turned on?",
+    "answer": "yes",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update"
+    ],
+    "on_labels": [
+      "Notifications",
+      "Auto-update"
+    ],
+    "split": "train"
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/synthetic/binary_state/images/00196.png",
+    "comp_type": "toggle_panel",
+    "q_type": "specific",
+    "question": "Is 'iCloud sync' turned on?",
+    "answer": "no",
+    "all_labels": [
+      "Notifications",
+      "Background refresh",
+      "Auto-update",
+      "iCloud sync"
+    ],
+    "on_labels": [
+      "Notifications"
+    ],
+    "split": "train"
+  }
+]

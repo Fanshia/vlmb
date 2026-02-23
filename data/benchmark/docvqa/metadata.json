@@ -1,0 +1,1695 @@
+[
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55228.png",
+    "question_id": "55228",
+    "question": "During the current year, how much is the \u2018research and development expenses for stores & spare parts consumed\u2019?",
+    "answers": [
+      "5,94,652 rupees",
+      "5,94,652"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45432.png",
+    "question_id": "45432",
+    "question": "What was the name of the person the letter written to?",
+    "answers": [
+      "Manolo"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/6028.png",
+    "question_id": "6028",
+    "question": "what is the mailing address of the individual?",
+    "answers": [
+      "P.O. Box 337"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43751.png",
+    "question_id": "43751",
+    "question": "What Ellen gilchrist wrote for the magazine?",
+    "answers": [
+      "A short story",
+      "short story"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55942.png",
+    "question_id": "55942",
+    "question": "What is the first month in the first table?",
+    "answers": [
+      "april",
+      "April"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58443.png",
+    "question_id": "58443",
+    "question": "Who is \u2018serving the meat industry since 1906\u2019?",
+    "answers": [
+      "american meat institute",
+      "AMERICAN MEAT INSTITUTE"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/320.png",
+    "question_id": "320",
+    "question": "which reference results are shown in this chart?",
+    "answers": [
+      "1R4F REFERENCE RESULTS",
+      "1R4F reference"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59611.png",
+    "question_id": "59611",
+    "question": "To Which University is the application?",
+    "answers": [
+      "University of Minnesota"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58448.png",
+    "question_id": "58448",
+    "question": "To whom the \u2018memorandum \u2019 is written ?",
+    "answers": [
+      "fmi workshop speakers",
+      "FMI Workshop Speakers"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55287.png",
+    "question_id": "55287",
+    "question": "During the year ended 31st March, 2004, how many 'board meetings' were held?",
+    "answers": [
+      "five",
+      "Five",
+      "five Board meetings were held",
+      "Five board meetings"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43131.png",
+    "question_id": "43131",
+    "question": "what was the amount incurred for 'restructuring' in 2009?",
+    "answers": [
+      "1,073"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56833.png",
+    "question_id": "56833",
+    "question": "How much is the 'Audit Fees' for Previous Year based on section 11)?",
+    "answers": [
+      "7,70,500"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/50879.png",
+    "question_id": "50879",
+    "question": "Dealer is located in which country?",
+    "answers": [
+      "Nigeria",
+      "nigeria"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/4522.png",
+    "question_id": "4522",
+    "question": "How many competetive smokers are taking part in the B1G4F multibrand intercept program?",
+    "answers": [
+      "500"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43790.png",
+    "question_id": "43790",
+    "question": "What is the year of review of pinnacle ultamet experience?",
+    "answers": [
+      "2011"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/52369.png",
+    "question_id": "52369",
+    "question": "What is written in big letters on the top right?",
+    "answers": [
+      "COPY"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5184.png",
+    "question_id": "5184",
+    "question": "What is the amount of Deferred futures profit?",
+    "answers": [
+      "716"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5173.png",
+    "question_id": "5173",
+    "question": "What is the chemical formula for Chlorine ?",
+    "answers": [
+      "Cl"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/11320.png",
+    "question_id": "11320",
+    "question": "What is the title of table 4?",
+    "answers": [
+      "Preplant herbicide effect on yields, Longmont,Colo., 1974"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/44210.png",
+    "question_id": "44210",
+    "question": "What is the third name under ' DePuv' ?",
+    "answers": [
+      "Steve Haas"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/25721.png",
+    "question_id": "25721",
+    "question": "Who has signed this letter?",
+    "answers": [
+      "Wendell G. Scott, M. D.",
+      "Wendell G. Scott"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43800.png",
+    "question_id": "43800",
+    "question": "How many \u2018total implanted\u2019?",
+    "answers": [
+      "1100"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56528.png",
+    "question_id": "56528",
+    "question": "What is the Index for Camel?",
+    "answers": [
+      "109",
+      "Index 109"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61763.png",
+    "question_id": "61763",
+    "question": "What type of communication is mentioned at the top of the document?",
+    "answers": [
+      "privileged communication",
+      "Privileged Communication"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61766.png",
+    "question_id": "61766",
+    "question": "What is the frequency and duration of visits of Dr. Elston to Fels Research Institute based on heading a). Dr. Elston to Fels Research Institute?",
+    "answers": [
+      "once per year for a period of two days"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/63636.png",
+    "question_id": "63636",
+    "question": "What is the first subheading ?",
+    "answers": [
+      "Mission"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/444.png",
+    "question_id": "444",
+    "question": "What is the subject of the letter?",
+    "answers": [
+      "Virginia Slims Superslims Consumer Testing"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56450.png",
+    "question_id": "56450",
+    "question": "Did the applicant have any graduate level course in statistics?",
+    "answers": [
+      "yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55264.png",
+    "question_id": "55264",
+    "question": "What is the page number?",
+    "answers": [
+      "45"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59569.png",
+    "question_id": "59569",
+    "question": "What is the date of arrival?",
+    "answers": [
+      "6/19/76"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/44784.png",
+    "question_id": "44784",
+    "question": "What is the heading numbered 12.2 ?",
+    "answers": [
+      "Gender"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/42298.png",
+    "question_id": "42298",
+    "question": "what is the sales in 2007?",
+    "answers": [
+      "317,916"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61794.png",
+    "question_id": "61794",
+    "question": "Who developed the document?",
+    "answers": [
+      "the committee on nutrition",
+      "Committee on Nutrition"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/18813.png",
+    "question_id": "18813",
+    "question": "What is substrate type ?",
+    "answers": [
+      "98621"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5159.png",
+    "question_id": "5159",
+    "question": "What is the factory name ?",
+    "answers": [
+      "Fort Morgan"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/32994.png",
+    "question_id": "32994",
+    "question": "What is the No. of Public Assistance Recipients in Johnson County?",
+    "answers": [
+      "690"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55948.png",
+    "question_id": "55948",
+    "question": "What are the 2 types of brand differentiation to invest in?",
+    "answers": [
+      "advertising, product innovation",
+      "Advertising, product innovation",
+      "(advertising, product innovation)"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58391.png",
+    "question_id": "58391",
+    "question": "What is written within the smallest rectangle?",
+    "answers": [
+      "80-1"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1929.png",
+    "question_id": "1929",
+    "question": "What is the term for the first liability listed here?",
+    "answers": [
+      "10 YEARS",
+      "10 years"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1959.png",
+    "question_id": "1959",
+    "question": "How much is the income amount from the salary which the filer receives from University of Cincinnati?",
+    "answers": [
+      "$240,055",
+      "240,055"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58671.png",
+    "question_id": "58671",
+    "question": "What is the title of the document?",
+    "answers": [
+      "ya job quote/invoice",
+      "YA Job Quote/Invoice"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61578.png",
+    "question_id": "61578",
+    "question": "What is the page number?",
+    "answers": [
+      "14",
+      "page 14"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1015.png",
+    "question_id": "1015",
+    "question": "What is the zipcode mentioned in the  To Address?",
+    "answers": [
+      "20857"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5507.png",
+    "question_id": "5507",
+    "question": "who is working in perc?",
+    "answers": [
+      "jane shaw",
+      "Jane Shaw"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/63598.png",
+    "question_id": "63598",
+    "question": "What is the total amount authorised in both accounts?",
+    "answers": [
+      "798.33"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45468.png",
+    "question_id": "45468",
+    "question": "Among the names given at the bottom, who is from New York?",
+    "answers": [
+      "Mr. Manuel E. Rionda"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/6774.png",
+    "question_id": "6774",
+    "question": "What is the subject of the letter?",
+    "answers": [
+      "STATE MINIMUM FOR PRIVATE LABEL"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/52538.png",
+    "question_id": "52538",
+    "question": "Who is the positive prepared for?",
+    "answers": [
+      "National Smoker Services"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/6035.png",
+    "question_id": "6035",
+    "question": "what is home telephone number of the individual?",
+    "answers": [
+      "540-429-5766"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/52678.png",
+    "question_id": "52678",
+    "question": "What does EC stand for?",
+    "answers": [
+      "Error Correct",
+      "Error correct"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/50532.png",
+    "question_id": "50532",
+    "question": "What is the heading of the table?",
+    "answers": [
+      "VFM smoker profile",
+      "VFM Smoker Profile"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55407.png",
+    "question_id": "55407",
+    "question": "What is written at the top left end of the page?",
+    "answers": [
+      "CIGFIL LTD Standalone Balance Sheet for period 01/04/2012 to 31/03/2013",
+      "CIGFIL LTD standalone balance sheet for period 01/04/2012 to 31/03/2013"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62510.png",
+    "question_id": "62510",
+    "question": "What is the year mentioned for the list of deceased members?",
+    "answers": [
+      "1952"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61131.png",
+    "question_id": "61131",
+    "question": "What is the name of the company?",
+    "answers": [
+      "Maggs Bros. LTD",
+      "Maggs Bros. Ltd"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/51753.png",
+    "question_id": "51753",
+    "question": "What is \u2018table 2\u2019 ?",
+    "answers": [
+      "frequency distribution of sweetner usage",
+      "Frequency distribution of sweetner usage"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58309.png",
+    "question_id": "58309",
+    "question": "What was the medication given in the first treatment?",
+    "answers": [
+      "mpa",
+      "MPA"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/15747.png",
+    "question_id": "15747",
+    "question": "Who is the client as per the document?",
+    "answers": [
+      "Hoechst Marion Roussel / Wyeth-Ayerst"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/452.png",
+    "question_id": "452",
+    "question": "For which position were the interviews conducted",
+    "answers": [
+      "Summer Intern Position"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/54376.png",
+    "question_id": "54376",
+    "question": "Who is the supplier?",
+    "answers": [
+      "PERKIN ELMER CORP",
+      "Perkin Elmer Corp"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56810.png",
+    "question_id": "56810",
+    "question": "How much \u2018amount due\u2019 in the invoice?",
+    "answers": [
+      "$52,00cr.",
+      "$52.00CR."
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62390.png",
+    "question_id": "62390",
+    "question": "Which is the flower store advertised?",
+    "answers": [
+      "grimm & gorly",
+      "Grimm & Gorly"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55237.png",
+    "question_id": "55237",
+    "question": "During previous year, how much is the \u2018Managerial remuneration to directors towards Perquisities\u2019?",
+    "answers": [
+      "19,83,110 rupees",
+      "19,83,110"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55943.png",
+    "question_id": "55943",
+    "question": "What is the fourth point in Table B?",
+    "answers": [
+      "mutual funds",
+      "Mutual funds"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/50773.png",
+    "question_id": "50773",
+    "question": "Give the number of the road on the North eastern side, which runs north-south?",
+    "answers": [
+      "41"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62392.png",
+    "question_id": "62392",
+    "question": "Which is the paint store advertised here?",
+    "answers": [
+      "frank feagans",
+      "Frank Feagans"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/410.png",
+    "question_id": "410",
+    "question": "what is the code number mentioned at the bottom of the page in reverse manner",
+    "answers": [
+      "51092 5213"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58512.png",
+    "question_id": "58512",
+    "question": "What is subheading I ?",
+    "answers": [
+      "Publication Program",
+      "Publication program"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61756.png",
+    "question_id": "61756",
+    "question": "Who is the chairman of the committee for the period 1956-57?",
+    "answers": [
+      "J. J. Phair"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56440.png",
+    "question_id": "56440",
+    "question": "What is the \"CAR NUMBER\"?",
+    "answers": [
+      "420367"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/47719.png",
+    "question_id": "47719",
+    "question": "What is the box number of 'memorial hospital'?",
+    "answers": [
+      "257",
+      "Box 257"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/3075.png",
+    "question_id": "3075",
+    "question": "What is the campaign average pH value ?",
+    "answers": [
+      "11.6"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/21070.png",
+    "question_id": "21070",
+    "question": "what is the name of  Mrs. Shiflet's daughter?",
+    "answers": [
+      "Patricia Allison"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56924.png",
+    "question_id": "56924",
+    "question": "How much is the amount due of 'M/s Meenakshi Stores' as on 31.03.1999 based on section 6 'SUNDRY DEBTORS'?",
+    "answers": [
+      "158863.44"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5604.png",
+    "question_id": "5604",
+    "question": "What is the Effective Date mentioned in this document?",
+    "answers": [
+      "3-26-01",
+      "3.26.01"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62940.png",
+    "question_id": "62940",
+    "question": "What type of financial statement is it?",
+    "answers": [
+      "STATEMENT OF EXPENSES",
+      "Statement of Expenses"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45764.png",
+    "question_id": "45764",
+    "question": "What is the Cost range for Parthenon Paper Number P3(2)?",
+    "answers": [
+      "$10,000-$15,000"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58332.png",
+    "question_id": "58332",
+    "question": "What time is the \u2018zero time\u2019?",
+    "answers": [
+      "2:00",
+      "2.00",
+      "Pm"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55104.png",
+    "question_id": "55104",
+    "question": "What is \u2018percentage of equity shares held up by government\u2019 from\u201901/04/2012 to 31/03/2013\u2019?",
+    "answers": [
+      "0.00%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/57804.png",
+    "question_id": "57804",
+    "question": "What is the \"required filing frequency\"?",
+    "answers": [
+      "monthly",
+      "MONTHLY"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/52637.png",
+    "question_id": "52637",
+    "question": "What is the total pages scanned?",
+    "answers": [
+      "1"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56797.png",
+    "question_id": "56797",
+    "question": "What is the C.Yr. Remuneration of Director 'S.R.Patel'?",
+    "answers": [
+      "10,80,000/-"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/4417.png",
+    "question_id": "4417",
+    "question": "What is the objective for markets where KOOL is weak?",
+    "answers": [
+      "Maintain share",
+      "maintain share"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/36309.png",
+    "question_id": "36309",
+    "question": "What is the percentage of Bilateral edema of male children between 15-19 years?",
+    "answers": [
+      "0.7"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/24438.png",
+    "question_id": "24438",
+    "question": "What is cost of chemicals and supplies?",
+    "answers": [
+      "485",
+      "$485"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56465.png",
+    "question_id": "56465",
+    "question": "Did Michael have any graduate level course in statistics?",
+    "answers": [
+      "yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/4525.png",
+    "question_id": "4525",
+    "question": "What is the allocated amount for fieldwork for Winston?",
+    "answers": [
+      "14,500",
+      "14500"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5594.png",
+    "question_id": "5594",
+    "question": "How does it taste like?",
+    "answers": [
+      "It has a tobacco taste"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/60954.png",
+    "question_id": "60954",
+    "question": "From Which University is it send?",
+    "answers": [
+      "YALE UNIVERSITY",
+      "Yale University"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/49362.png",
+    "question_id": "49362",
+    "question": "When did the sea bird wreck occur ?",
+    "answers": [
+      "autumn 1969",
+      "Autumn 1969",
+      "1969"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59708.png",
+    "question_id": "59708",
+    "question": "Which days \u2018Epidemiology of Occupational Hazards\u2019 course conducted?",
+    "answers": [
+      "T-Th-S"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45625.png",
+    "question_id": "45625",
+    "question": "Which step \u2018figure 2 \u2018refers to?",
+    "answers": [
+      "STEP 2",
+      "Step 2"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59616.png",
+    "question_id": "59616",
+    "question": "What is the amount of the check to be sent along with the application?",
+    "answers": [
+      "$25.00"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/63046.png",
+    "question_id": "63046",
+    "question": "How many locations does the bank have?",
+    "answers": [
+      "21"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/826.png",
+    "question_id": "826",
+    "question": "What is name of the sweetner which is used for Diet Slice?",
+    "answers": [
+      "NutraSweet"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56459.png",
+    "question_id": "56459",
+    "question": "Did John have had any graduate level course in statistics?",
+    "answers": [
+      "yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/11319.png",
+    "question_id": "11319",
+    "question": "what is the % of sugar in untreated?",
+    "answers": [
+      "17.1%",
+      "17.1"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/51654.png",
+    "question_id": "51654",
+    "question": "Who is the letter to?",
+    "answers": [
+      "Tim"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55453.png",
+    "question_id": "55453",
+    "question": "What is the 'Physical' No. of Shareholders for No. of Shares \" 1-500\" based on 'table A. Distribution of Shareholding' ?",
+    "answers": [
+      "23904"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62511.png",
+    "question_id": "62511",
+    "question": "Which city is Dr. Ernest E. Muirhead from?",
+    "answers": [
+      "dallas",
+      "Dallas"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62507.png",
+    "question_id": "62507",
+    "question": "From which State is Dr. Sol Sherry?",
+    "answers": [
+      "ohio",
+      "Ohio"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43144.png",
+    "question_id": "43144",
+    "question": "how much did the company earn in 2010 in terms of 'gross profits'?",
+    "answers": [
+      "42,795"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/51601.png",
+    "question_id": "51601",
+    "question": "What is the date on the \u2018form\u2019?",
+    "answers": [
+      "3/31/75"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5468.png",
+    "question_id": "5468",
+    "question": "What is the name of the State ?",
+    "answers": [
+      "Virginia"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64329.png",
+    "question_id": "64329",
+    "question": "when is the local IRB meeting scheduled?",
+    "answers": [
+      "Every month",
+      "every month",
+      "Every Months"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58687.png",
+    "question_id": "58687",
+    "question": "What is the CURRENT INVOICE amount for TOTAL SUPPORT SERVICES in $?",
+    "answers": [
+      "245.01"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/19089.png",
+    "question_id": "19089",
+    "question": "What kind of form is it?",
+    "answers": [
+      "DOCUMENTATION APPROVAL FORM"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/11316.png",
+    "question_id": "11316",
+    "question": "what is the % of sugar in nortron?",
+    "answers": [
+      "17.3",
+      "17.3%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/18821.png",
+    "question_id": "18821",
+    "question": "What is the date mentioned in the form ?",
+    "answers": [
+      "September 28, 1988"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56275.png",
+    "question_id": "56275",
+    "question": "What is the performance and index for Vantage?",
+    "answers": [
+      "performing well (Avg. 110)",
+      "Performing well (Avg. 110)"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/397.png",
+    "question_id": "397",
+    "question": "what percentage of Menthol is mentinoed",
+    "answers": [
+      "0.57%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/33000.png",
+    "question_id": "33000",
+    "question": "What is the heading?",
+    "answers": [
+      "ABSTRACT"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58482.png",
+    "question_id": "58482",
+    "question": "What is point number 2 in the Follow-up suggestions at all meetings?",
+    "answers": [
+      "invitation to other programs",
+      "Invitation to other programs"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56456.png",
+    "question_id": "56456",
+    "question": "In which year is the summer session held?",
+    "answers": [
+      "1976"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5422.png",
+    "question_id": "5422",
+    "question": "What is the subject of this correspondence?",
+    "answers": [
+      "GREENHOUSE PROGRAM"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59978.png",
+    "question_id": "59978",
+    "question": "What is the recommended maximum residue limit of phosalone on cherries?",
+    "answers": [
+      "10"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/57986.png",
+    "question_id": "57986",
+    "question": "Was the second treatment effective?",
+    "answers": [
+      "Yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56949.png",
+    "question_id": "56949",
+    "question": "Which hotel\u2019s bill is given?",
+    "answers": [
+      "delmonico's hotel",
+      "DELMONICO\u2019S Hotel"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/27870.png",
+    "question_id": "27870",
+    "question": "who is the sectretary of the congress?",
+    "answers": [
+      "john g. bieri",
+      "John G. Bieri"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/18745.png",
+    "question_id": "18745",
+    "question": "What is the coupon quantity for Cincinnati Market?",
+    "answers": [
+      "50M"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5177.png",
+    "question_id": "5177",
+    "question": "What is the parts per million Hypothetical Combinations for Calcium Phosphate ?",
+    "answers": [
+      "6.7"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43611.png",
+    "question_id": "43611",
+    "question": "What is the mean age of the patients?",
+    "answers": [
+      "62"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61230.png",
+    "question_id": "61230",
+    "question": "Which plot shows a higher peak?",
+    "answers": [
+      "Men"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/584.png",
+    "question_id": "584",
+    "question": "What was the second suggestion to improve the product?",
+    "answers": [
+      "to reduce and/or increase strength."
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/53475.png",
+    "question_id": "53475",
+    "question": "What is the last edit date?",
+    "answers": [
+      "03/26/96"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56451.png",
+    "question_id": "56451",
+    "question": "Did the applicant have any graduate level course in epidemiology?",
+    "answers": [
+      "yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64322.png",
+    "question_id": "64322",
+    "question": "what is the practice speciality?",
+    "answers": [
+      "Cardiology (Lipid Specialist)",
+      "cardiology (lipid specialist)",
+      "Cardiology"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/60389.png",
+    "question_id": "60389",
+    "question": "What is the serving size (oz)?",
+    "answers": [
+      "4.5"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56400.png",
+    "question_id": "56400",
+    "question": "What is the useful lives or depreciation rates for plant and equipment for both financial years?",
+    "answers": [
+      "21.00"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1696.png",
+    "question_id": "1696",
+    "question": "What is the first HOT ISSUE mentioned?",
+    "answers": [
+      "WIIN/WRDA (Matt)"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59945.png",
+    "question_id": "59945",
+    "question": "What is the box #?",
+    "answers": [
+      "218"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64681.png",
+    "question_id": "64681",
+    "question": "What is the deficiency level for Haemoglobin in blood?",
+    "answers": [
+      "<12.0",
+      "< 12.0"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59713.png",
+    "question_id": "59713",
+    "question": "What is the check amount send along with the application?",
+    "answers": [
+      "$25.00"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59858.png",
+    "question_id": "59858",
+    "question": "What is the departure date?",
+    "answers": [
+      "7/10"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/63702.png",
+    "question_id": "63702",
+    "question": "How many patients are in group \"lab.data obtained initially, after 2 months and in some instances after 4 months\" under \"Placebo\"??",
+    "answers": [
+      "4"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61761.png",
+    "question_id": "61761",
+    "question": "What is the date mentioned at the footer?",
+    "answers": [
+      "january, 1980",
+      "January, 1980"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43134.png",
+    "question_id": "43134",
+    "question": "Which year shows a higher 'gross profit' ?",
+    "answers": [
+      "2008"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45770.png",
+    "question_id": "45770",
+    "question": "What is the Subject for Parthenon Paper Number PC(4)?",
+    "answers": [
+      "Osteoporosis"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/32885.png",
+    "question_id": "32885",
+    "question": "What is the population in the county 'Scott' ?",
+    "answers": [
+      "34,400"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59451.png",
+    "question_id": "59451",
+    "question": "Who is the chairman for the evening session (after tea)?",
+    "answers": [
+      "mr. l. j. mangan",
+      "Mr. L. J. Mangan",
+      "l. j. mangan"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45658.png",
+    "question_id": "45658",
+    "question": "According to step2, where to keep the 3tips of the AB extractor?",
+    "answers": [
+      "any three scallops on the face of the pinnacle shell"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55337.png",
+    "question_id": "55337",
+    "question": "What is the \u2018crude rate \u2018 during the year 1901 according to the table?",
+    "answers": [
+      "0.00070",
+      "Deaths per year per mid year population"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/60815.png",
+    "question_id": "60815",
+    "question": "What is the telephone number of WASHINGTON UNIVERSITY  ?",
+    "answers": [
+      "314/863-0100"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/57891.png",
+    "question_id": "57891",
+    "question": "What is the target date for WP2(4)?",
+    "answers": [
+      "late 1999/early 2000",
+      "Late 1999/Early 2000"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58803.png",
+    "question_id": "58803",
+    "question": "What is the heading of the first column of the table?",
+    "answers": [
+      "Account Names:",
+      "Account names"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/25720.png",
+    "question_id": "25720",
+    "question": "Which company is mentioned in the letter head?",
+    "answers": [
+      "SCOTT RADIOLOGICAL GROUP, INC."
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59929.png",
+    "question_id": "59929",
+    "question": "How long is the talk by Sir David Orr, on Friday?",
+    "answers": [
+      "40 MINUTES",
+      "40 minutes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61619.png",
+    "question_id": "61619",
+    "question": "What is the RDA of iron for a physically active man(mg)?",
+    "answers": [
+      "12"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59856.png",
+    "question_id": "59856",
+    "question": "What is the date of the application?",
+    "answers": [
+      "3/25"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/60457.png",
+    "question_id": "60457",
+    "question": "Who received the Award?",
+    "answers": [
+      "Henry H. Reichhold"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/3076.png",
+    "question_id": "3076",
+    "question": "What is the composite pH value ?",
+    "answers": [
+      "11.0"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64298.png",
+    "question_id": "64298",
+    "question": "What is the journal of Publication?",
+    "answers": [
+      "DIABETIC MEDICINE - JOURNAL OF DIABETES UK",
+      "Diabetic Medicine - Journal of Diabetes UK"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/8048.png",
+    "question_id": "8048",
+    "question": "What is the SKU quantity?",
+    "answers": [
+      "20"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/792.png",
+    "question_id": "792",
+    "question": "Which sample is attached with the letter, as per Mr White's request ?",
+    "answers": [
+      "Orange flavored nutritional beverage powder, SAMSON",
+      "SAMSON",
+      "Orange flavored nutritional beverage powder"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/63711.png",
+    "question_id": "63711",
+    "question": "What is the room no. for Group I ?",
+    "answers": [
+      "123",
+      "123 State Health Department"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/51530.png",
+    "question_id": "51530",
+    "question": "Who is the letter addressed to?",
+    "answers": [
+      "The public communications committee"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/53576.png",
+    "question_id": "53576",
+    "question": "What was placed on the front counter or selling area?",
+    "answers": [
+      "easel card",
+      "Easel card",
+      "The Easel card"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/8049.png",
+    "question_id": "8049",
+    "question": "What is the promotional packaging UPC?",
+    "answers": [
+      "12300-23860"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56273.png",
+    "question_id": "56273",
+    "question": "What is the performance and index for brands Winston/Camel ?",
+    "answers": [
+      "Highly overdeveloped averaging 220/180 respectively"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/6776.png",
+    "question_id": "6776",
+    "question": "Who has sent the fax?",
+    "answers": [
+      "Fran Rhode",
+      "Fran"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/54371.png",
+    "question_id": "54371",
+    "question": "What is the Purchase order no.?",
+    "answers": [
+      "99-19686",
+      "99 - 19686"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5505.png",
+    "question_id": "5505",
+    "question": "what does perc stands for ?",
+    "answers": [
+      "political economy research center"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/61791.png",
+    "question_id": "61791",
+    "question": "What is the title of the document?",
+    "answers": [
+      "diet and coronary heart disease",
+      "DIET AND CORONARY HEART DISEASE"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1167.png",
+    "question_id": "1167",
+    "question": "what is the mortality of group 1?",
+    "answers": [
+      "36/60"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/45643.png",
+    "question_id": "45643",
+    "question": "Which step \u2018figure 4\u2019 refers to?",
+    "answers": [
+      "STEP 4",
+      "Step 4"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59608.png",
+    "question_id": "59608",
+    "question": "What is written within the logo?",
+    "answers": [
+      "let yourself grow!",
+      "Let yourself grow!"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/7010.png",
+    "question_id": "7010",
+    "question": "What is the Fax Number of the Recipient ?",
+    "answers": [
+      "2308"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/1164.png",
+    "question_id": "1164",
+    "question": "what is the % of group 6 ?",
+    "answers": [
+      "66.7",
+      "66.7%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/58029.png",
+    "question_id": "58029",
+    "question": "What is the page number given at the header ?",
+    "answers": [
+      "36"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/5558.png",
+    "question_id": "5558",
+    "question": "What is the total number of cartons?",
+    "answers": [
+      "6"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64703.png",
+    "question_id": "64703",
+    "question": "What is the heading of the first column?",
+    "answers": [
+      "DATE OF SERVICE",
+      "Date of service"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/408.png",
+    "question_id": "408",
+    "question": "What is the name of the research program?",
+    "answers": [
+      "MAJOR STRATEGIC RESEARCH PROGRAMS",
+      "MAJOR STRATEGIC"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/36601.png",
+    "question_id": "36601",
+    "question": "what is the # servings/ day of Kool aid ?",
+    "answers": [
+      "0.5"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/16473.png",
+    "question_id": "16473",
+    "question": "What is the page no mentioned in this document?",
+    "answers": [
+      "16"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/50467.png",
+    "question_id": "50467",
+    "question": "What is the figure number?",
+    "answers": [
+      "2",
+      "Figure 2"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43226.png",
+    "question_id": "43226",
+    "question": "What is the minimum wage rate in Montana?",
+    "answers": [
+      "$7.80/HOUR",
+      "$7.80/hour"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64620.png",
+    "question_id": "64620",
+    "question": "What is the first option for 'relative class standing' ?",
+    "answers": [
+      "highest quarter",
+      "Highest quarter"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/55941.png",
+    "question_id": "55941",
+    "question": "What is the page number?",
+    "answers": [
+      "16"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64614.png",
+    "question_id": "64614",
+    "question": "Who is it addressed to?",
+    "answers": [
+      "State of California"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/36594.png",
+    "question_id": "36594",
+    "question": "what is the % not eating for sugar?",
+    "answers": [
+      "5",
+      "5%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/18512.png",
+    "question_id": "18512",
+    "question": "From which university has Arnold completed his B.S. ?",
+    "answers": [
+      "The Ohio State University"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/59706.png",
+    "question_id": "59706",
+    "question": "Which course is given in the A.M. Schedule?",
+    "answers": [
+      "Fundamentals of Biostatistics"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56784.png",
+    "question_id": "56784",
+    "question": "Whether company has subsidiary companies in period '01/04/2012 to 31/03/2013' based on table 2?",
+    "answers": [
+      "no",
+      "No"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/49595.png",
+    "question_id": "49595",
+    "question": "In which year did he do his Ph. D. from the University of Oklahoma ?",
+    "answers": [
+      "1952"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43599.png",
+    "question_id": "43599",
+    "question": "Out of total patients how many were females?",
+    "answers": [
+      "622"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/44271.png",
+    "question_id": "44271",
+    "question": "What comes after 'case report forms' under the sub heading 'item'?",
+    "answers": [
+      "Risk Analysis"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62139.png",
+    "question_id": "62139",
+    "question": "What is building #90?",
+    "answers": [
+      "WOMEN'S GYM",
+      "Women's gym"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/56908.png",
+    "question_id": "56908",
+    "question": "What are the non menthol brands ?",
+    "answers": [
+      "Camel/Marlboro"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/449.png",
+    "question_id": "449",
+    "question": "What is the name of the addressee?",
+    "answers": [
+      "Dr. Ed Gee"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/16430.png",
+    "question_id": "16430",
+    "question": "What is the page no mentioned in this document?",
+    "answers": [
+      "31"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/16501.png",
+    "question_id": "16501",
+    "question": "When was the questionnaire design and data collection methodology were established?",
+    "answers": [
+      "Late 1980",
+      "1980"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43229.png",
+    "question_id": "43229",
+    "question": "'Have business needs changed since original approval'?",
+    "answers": [
+      "Yes",
+      "yes"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/19071.png",
+    "question_id": "19071",
+    "question": "What is the business telephone number ?",
+    "answers": [
+      "(312) 641-1100"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/43813.png",
+    "question_id": "43813",
+    "question": "What is the percentage shown under \u2018no reported revisions\u2019?",
+    "answers": [
+      "98.8%"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/62132.png",
+    "question_id": "62132",
+    "question": "What is the location of building #53?",
+    "answers": [
+      "C-4"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/32990.png",
+    "question_id": "32990",
+    "question": "What is the page no mentioned in this document?",
+    "answers": [
+      "Page 8",
+      "8"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/44216.png",
+    "question_id": "44216",
+    "question": "What is the last point under the sub heading 'section' ?",
+    "answers": [
+      "Risk Analysis"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/32552.png",
+    "question_id": "32552",
+    "question": "how much is the thickening of conjunctivae in 1944?",
+    "answers": [
+      "76.6"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/64357.png",
+    "question_id": "64357",
+    "question": "What is marked with the * symbol at the top of the document?",
+    "answers": [
+      "Former Director of the Framingham heart study",
+      "Former Director of the Framengham heart study"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/42105.png",
+    "question_id": "42105",
+    "question": "What is the name of the consulting agency given below the logo?",
+    "answers": [
+      "accumyn",
+      "ACCUMYN",
+      "accumyn consulting"
+    ]
+  },
+  {
+    "image_path": "/Users/xiafan/vlmb/data/benchmark/docvqa/images/60384.png",
+    "question_id": "60384",
+    "question": "What is the quantity of Sodium per serving size (mg)?",
+    "answers": [
+      "639"
+    ]
+  }
+]

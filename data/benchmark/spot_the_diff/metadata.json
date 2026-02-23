@@ -1,0 +1,1496 @@
+[
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00000_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00000_b.png",
+    "has_diff": false,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00001_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00001_b.png",
+    "has_diff": true,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "There is no man walking near the far left umbrella. There is not a person walking up the stairs.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is no man walking near the far left umbrella. There is not a person walking up the stairs."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00002_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00002_b.png",
+    "has_diff": false,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "There is no difference between the two.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00003_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00003_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00004_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00004_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "Man on right in red has moved. Woman on left is gone. Man in top right has moved to the left. Clouds have changed.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Man on right in red has moved. Woman on left is gone. Man in top right has moved to the left. Clouds have changed."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00005_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00005_b.png",
+    "has_diff": true,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "There are three people in the before image two in the after image. There is a white pickup in the before image which is absent in the after.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are three people in the before image two in the after image. There is a white pickup in the before image which is absent in the after."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00006_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00006_b.png",
+    "has_diff": true,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "The person in red on the side walk is no longer there. A person walking across the lot is there now. A silver car exiting the lot is now there. A person in white is next to the new silver car.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person in red on the side walk is no longer there. A person walking across the lot is there now. A silver car exiting the lot is now there. A person in white is next to the new silver car."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00007_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00007_b.png",
+    "has_diff": false,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "No differences spoted.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00008_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00008_b.png",
+    "has_diff": false,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "No difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00009_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00009_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "One person has left the grassy area. There were seven people on the sidewalk but now there are four.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "One person has left the grassy area. There were seven people on the sidewalk but now there are four."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00010_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00010_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "A person is no longer standing next to the car at the top left part of the photo.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A person is no longer standing next to the car at the top left part of the photo."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00011_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00011_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "The right photo contains people in the forefront of the image whereas the right photo contains people in the background.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The right photo contains people in the forefront of the image whereas the right photo contains people in the background."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00012_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00012_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "The car and the person standing next to the car is no longer there. The car driving on the street is no longer there.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The car and the person standing next to the car is no longer there. The car driving on the street is no longer there."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00013_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00013_b.png",
+    "has_diff": false,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "No difference between two images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00014_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00014_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "The two people walking away from the third is further away. There is now a car pulling into the parking lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The two people walking away from the third is further away. There is now a car pulling into the parking lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00015_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00015_b.png",
+    "has_diff": false,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "There are no differences between these two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00016_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00016_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "There is no difference between the two.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00017_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00017_b.png",
+    "has_diff": false,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00018_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00018_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There is a person crossing the street. There are no people behind the car. There are 3 people in front of the car.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a person crossing the street. There are no people behind the car. There are 3 people in front of the car."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00019_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00019_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "I see no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00020_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00020_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There are no differences in the photos.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00021_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00021_b.png",
+    "has_diff": false,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "There appears to be no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00022_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00022_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There is no difference in the image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00023_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00023_b.png",
+    "has_diff": false,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "No differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00024_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00024_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "In the before photo the streets are clear. In the after photo a silver car is turning into the street possibly from a parking lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the before photo the streets are clear. In the after photo a silver car is turning into the street possibly from a parking lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00025_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00025_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "One humans is walking.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "One humans is walking."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00026_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00026_b.png",
+    "has_diff": false,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "There are no differences between the two photos except for a tiny gap of light in the trees on the upper right side of the photo.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00027_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00027_b.png",
+    "has_diff": true,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "There are fewer visible people in the frame. The group of people have moved.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are fewer visible people in the frame. The group of people have moved."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00028_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00028_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "The traffic in the road has changed slightly. The people walking on the sidewalk on the far right have changed.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The traffic in the road has changed slightly. The people walking on the sidewalk on the far right have changed."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00029_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00029_b.png",
+    "has_diff": false,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "Therrer are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00030_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00030_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "No difference in photos.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00031_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00031_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "The pictures are the same no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00032_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00032_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "Black car in the top left has moved in to the parking space.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Black car in the top left has moved in to the parking space."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00033_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00033_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "No difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00034_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00034_b.png",
+    "has_diff": true,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is an extra black car parked on the left hand side.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is an extra black car parked on the left hand side."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00035_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00035_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There are no differences noted.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00036_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00036_b.png",
+    "has_diff": false,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00037_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00037_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00038_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00038_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00039_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00039_b.png",
+    "has_diff": true,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "The grey car by the stop sign in no longer in view. The person standing by the grey car is no long in view. There are two people standing by the red car that is parked in the back of the parking lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The grey car by the stop sign in no longer in view. The person standing by the grey car is no long in view. There are two people standing by the red car that is parked in the back of the parking lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00040_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00040_b.png",
+    "has_diff": false,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00041_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00041_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "I see no difference between the photos.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00042_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00042_b.png",
+    "has_diff": false,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "There is no difference in these pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00043_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00043_b.png",
+    "has_diff": true,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "The person in front of the courtyard entrance moved closer to the building.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person in front of the courtyard entrance moved closer to the building."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00044_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00044_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "No differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00045_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00045_b.png",
+    "has_diff": false,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "There seems to be no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00046_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00046_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "In the after image there are several pedestrians near the top of the staircase.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the after image there are several pedestrians near the top of the staircase."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00047_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00047_b.png",
+    "has_diff": false,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "I see no differences. The cars are the same there are no people in both images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00048_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00048_b.png",
+    "has_diff": false,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "I see no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00049_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00049_b.png",
+    "has_diff": false,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00050_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00050_b.png",
+    "has_diff": false,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00051_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00051_b.png",
+    "has_diff": true,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "There is now a car in the parking lot. The two people have changed position slightly.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is now a car in the parking lot. The two people have changed position slightly."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00052_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00052_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00053_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00053_b.png",
+    "has_diff": true,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "The person walking is not there anymore. The car is there now.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person walking is not there anymore. The car is there now."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00054_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00054_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "A car is now pulling into the center lane from the main street.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A car is now pulling into the center lane from the main street."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00055_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00055_b.png",
+    "has_diff": false,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "No difference this these two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00056_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00056_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "The right image is different cause there is a man walking toward the stop sign in a white shirt and someone walking near the red car. Where as on the left there s a red shirt man near the stop sign and a few cars entering and leaving.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The right image is different cause there is a man walking toward the stop sign in a white shirt and someone walking near the red car. Where as on the left there s a red shirt man near the stop sign and a few cars entering and leaving."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00057_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00057_b.png",
+    "has_diff": false,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "I see no differences between the two images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00058_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00058_b.png",
+    "has_diff": true,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "The image on the left has 3 people in the front of the image the image on the right almost appears to have 2 people hugging but it might just be one person with a big shadow. The image on the right has the legs of two people towards the back that aren t in the left image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The image on the left has 3 people in the front of the image the image on the right almost appears to have 2 people hugging but it might just be one person with a big shadow. The image on the right has the legs of two people towards the back that aren t in the left image."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00059_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00059_b.png",
+    "has_diff": true,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "The group in the background is now missing. There is now a group on the right under the lamppost. There is now a couple walking near the building.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The group in the background is now missing. There is now a group on the right under the lamppost. There is now a couple walking near the building."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00060_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00060_b.png",
+    "has_diff": true,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "A silver car is entering the lot. A red car is on the side street. The dark vehicle is on the sidewalk.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A silver car is entering the lot. A red car is on the side street. The dark vehicle is on the sidewalk."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00061_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00061_b.png",
+    "has_diff": false,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "There are no differences in the images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00062_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00062_b.png",
+    "has_diff": false,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "I see no differences between the two images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00063_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00063_b.png",
+    "has_diff": false,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00064_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00064_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "There is more cars.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is more cars."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00065_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00065_b.png",
+    "has_diff": true,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "The people in the picture are at different places on the staircases in each picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The people in the picture are at different places on the staircases in each picture."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00066_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00066_b.png",
+    "has_diff": true,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "The black car leaving the parking lot is further down the street. The blue truck entering the parking lot area is further into that area.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The black car leaving the parking lot is further down the street. The blue truck entering the parking lot area is further into that area."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00067_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00067_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "There is less tables.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is less tables."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00068_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00068_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There are no differences in this photo.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00069_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00069_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "The car in the street has moved.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The car in the street has moved."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00070_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00070_b.png",
+    "has_diff": false,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00071_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00071_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "No differences i can see.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00072_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00072_b.png",
+    "has_diff": false,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00073_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00073_b.png",
+    "has_diff": true,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "In the after image there is no blue truck.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the after image there is no blue truck."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00074_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00074_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There are people walking on the stairs now.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are people walking on the stairs now."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00075_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00075_b.png",
+    "has_diff": false,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "I can see no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00076_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00076_b.png",
+    "has_diff": true,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "A grey car is turning into the median in the parking area. A person in a white shirt is at the stop sign in the grassy area.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A grey car is turning into the median in the parking area. A person in a white shirt is at the stop sign in the grassy area."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00077_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00077_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There are more people visible. There are more visible cars.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are more people visible. There are more visible cars."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00078_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00078_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "I see no differences between photos.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00079_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00079_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "A black car now appears in the bottom right of the frame. The door is now closed for the red car on the right of frame. The door is closed and the person is no longer visible for the small white suv in the center parking area. A person with an umbrella is no longer visible near the top left of the frame.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A black car now appears in the bottom right of the frame. The door is now closed for the red car on the right of frame. The door is closed and the person is no longer visible for the small white suv in the center parking area. A person with an umbrella is no longer visible near the top left of the frame."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00080_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00080_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There is no difference between the two picrues.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00081_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00081_b.png",
+    "has_diff": true,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "The person under the umbrellas has changed their position.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person under the umbrellas has changed their position."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00082_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00082_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "In the before image there is a car parked on the cross street that is not in the after image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the before image there is a car parked on the cross street that is not in the after image."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00083_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00083_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There are no differences in these pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00084_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00084_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "No difference found.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00085_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00085_b.png",
+    "has_diff": true,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There are no vehicles on the road in photo 1. There are 2 vehicles on the road in photo 2.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are no vehicles on the road in photo 1. There are 2 vehicles on the road in photo 2."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00086_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00086_b.png",
+    "has_diff": true,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "Less pepole are walking.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Less pepole are walking."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00087_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00087_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There are more cars in the before image. There are less cars in the after image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are more cars in the before image. There are less cars in the after image."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00088_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00088_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "No difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00089_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00089_b.png",
+    "has_diff": true,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is a black car in photo 1. There is a white car in photo 2.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a black car in photo 1. There is a white car in photo 2."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00090_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00090_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "New people are in the top background.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "New people are in the top background."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00091_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00091_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "The gray car is seen in a different spot in the after picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The gray car is seen in a different spot in the after picture."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00092_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00092_b.png",
+    "has_diff": false,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "There are no differences to spot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00093_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00093_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "Person walking down stairs has been added. People by the atm have been moved around.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Person walking down stairs has been added. People by the atm have been moved around."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00094_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00094_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "The blue truck has moved.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The blue truck has moved."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00095_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00095_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "In the after image there are two people sitting on the rightmost top area of the image in the before there is one. In the after image there is a person walking up the stairs. In the after image there is a person by the red door wearing a white shirt.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the after image there are two people sitting on the rightmost top area of the image in the before there is one. In the after image there is a person walking up the stairs. In the after image there is a person by the red door wearing a white shirt."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00096_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00096_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00097_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00097_b.png",
+    "has_diff": true,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "Man in black shirt is different. Man with grey shirt with backpack is not there. 2 people in background on right side is new.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Man in black shirt is different. Man with grey shirt with backpack is not there. 2 people in background on right side is new."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00098_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00098_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There appears to be no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00099_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00099_b.png",
+    "has_diff": false,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00100_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00100_b.png",
+    "has_diff": true,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "There are three cars instead of two together. No car entering the parking lot. No car at the intersection. A car is parked on the pavement. People are standing next to a vehicle.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are three cars instead of two together. No car entering the parking lot. No car at the intersection. A car is parked on the pavement. People are standing next to a vehicle."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00101_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00101_b.png",
+    "has_diff": false,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There seems to be no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00102_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00102_b.png",
+    "has_diff": true,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "The tip of a car is no longer visible on he far left. A blue truck is visible in the center. A dark car is on the road on the far right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The tip of a car is no longer visible on he far left. A blue truck is visible in the center. A dark car is on the road on the far right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00103_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00103_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "In the after photo there are new people on the staircase. In the after photo there is no longer a person in a white shirt walking on the top patio area. In the after photo you see two new people walking to the left on the top patio.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the after photo there are new people on the staircase. In the after photo there is no longer a person in a white shirt walking on the top patio area. In the after photo you see two new people walking to the left on the top patio."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00104_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00104_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00105_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00105_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "There are no differences in this picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00106_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00106_b.png",
+    "has_diff": false,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "There is no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00107_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00107_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "There are no differences beteween the pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00108_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00108_b.png",
+    "has_diff": false,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "No difference found.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00109_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00109_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "No differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00110_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00110_b.png",
+    "has_diff": false,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "No differences i can see.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00111_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00111_b.png",
+    "has_diff": false,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00112_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00112_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There are no differences in the after picture and before picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00113_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00113_b.png",
+    "has_diff": false,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "I see no differences from the before and after pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00114_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00114_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "A car in the intersection has appeaered as well as a car in the lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A car in the intersection has appeaered as well as a car in the lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00115_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00115_b.png",
+    "has_diff": false,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "There are no differences in the pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00116_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00116_b.png",
+    "has_diff": false,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "I see no difference between the photos.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00117_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00117_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "Person gone in second lane.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Person gone in second lane."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00118_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00118_b.png",
+    "has_diff": true,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "The person sitting down has changed positions. The person on the stairs is no longer there.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person sitting down has changed positions. The person on the stairs is no longer there."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00119_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00119_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "There is no difference between the images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00120_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00120_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "The people in the previous picture are gone. Two men are now in the frame at the middle bottom of the screen.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The people in the previous picture are gone. Two men are now in the frame at the middle bottom of the screen."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00121_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00121_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There is a person walking in the lane with the down arrow in the first picture but not in the second picture. There is a grey car in front of the ride car in the second picture but not in the first picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a person walking in the lane with the down arrow in the first picture but not in the second picture. There is a grey car in front of the ride car in the second picture but not in the first picture."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00122_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00122_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "The small black car which was parked in front of the first row of cars is now missing.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The small black car which was parked in front of the first row of cars is now missing."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00123_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00123_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "There is no difference in the right image from the left.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00124_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00124_b.png",
+    "has_diff": false,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "No difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00125_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00125_b.png",
+    "has_diff": true,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "The blue truck on the left has moved slightly.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The blue truck on the left has moved slightly."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00126_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00126_b.png",
+    "has_diff": true,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is a car on the right exiting the parking lot on the right image but there is no car on the left image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a car on the right exiting the parking lot on the right image but there is no car on the left image."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00127_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00127_b.png",
+    "has_diff": true,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "The silver car is not at the stop sign. There is a car pulling in to the parking lot. The after image shows much more of the terrain.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The silver car is not at the stop sign. There is a car pulling in to the parking lot. The after image shows much more of the terrain."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00128_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00128_b.png",
+    "has_diff": true,
+    "original_question": "Discover the changes evident in these two photos.",
+    "original_answer": "There is now a person walking. The car in the back is not there anymore.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is now a person walking. The car in the back is not there anymore."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00129_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00129_b.png",
+    "has_diff": false,
+    "original_question": "Discern the dissimilarities in these two pictures.",
+    "original_answer": "There are no differences between the two images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00130_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00130_b.png",
+    "has_diff": true,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "The blue truck is now in the picture on the right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The blue truck is now in the picture on the right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00131_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00131_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "All of the people have changed position.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "All of the people have changed position."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00132_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00132_b.png",
+    "has_diff": false,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00133_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00133_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "There is a another person walking through the parking lot. The door of the brown suv is closed.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a another person walking through the parking lot. The door of the brown suv is closed."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00134_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00134_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There is a group of two added center bottom. In the group of three center right one of them has their hand above their head.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a group of two added center bottom. In the group of three center right one of them has their hand above their head."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00135_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00135_b.png",
+    "has_diff": false,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00136_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00136_b.png",
+    "has_diff": false,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00137_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00137_b.png",
+    "has_diff": true,
+    "original_question": "Assess the differences in these images.",
+    "original_answer": "There is no car on the road in photo 1. There is a truck on the road in photo 2.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is no car on the road in photo 1. There is a truck on the road in photo 2."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00138_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00138_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "There is a silver vehicle now traveling in the lane on the right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a silver vehicle now traveling in the lane on the right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00139_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00139_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "The image on the left has 5 people and the image on the right has 2.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The image on the left has 5 people and the image on the right has 2."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00140_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00140_b.png",
+    "has_diff": true,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "The person has walked further across the parking lot. There is a new car pulling into the parking lot. The blue car is further into the parking lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person has walked further across the parking lot. There is a new car pulling into the parking lot. The blue car is further into the parking lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00141_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00141_b.png",
+    "has_diff": false,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "I see no differences in the before and after pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00142_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00142_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "There are two people with different objects by the black car.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There are two people with different objects by the black car."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00143_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00143_b.png",
+    "has_diff": true,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "The red car is present in the after image and not in the before. The guy is on the left side of the truck in the after sand in the before the guy is on the right. A woman is on the sidewalk in pink on the after but is not present in the before.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The red car is present in the after image and not in the before. The guy is on the left side of the truck in the after sand in the before the guy is on the right. A woman is on the sidewalk in pink on the after but is not present in the before."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00144_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00144_b.png",
+    "has_diff": true,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "I see people in the parking lot in the after picture. I see an extra white car and red car parked in the parking lot in the after picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "I see people in the parking lot in the after picture. I see an extra white car and red car parked in the parking lot in the after picture."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00145_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00145_b.png",
+    "has_diff": true,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "Dark gray car toward the right is gone. Group of people have gone from the middle.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Dark gray car toward the right is gone. Group of people have gone from the middle."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00146_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00146_b.png",
+    "has_diff": false,
+    "original_question": "Identify the discrepancies between these two pictures.",
+    "original_answer": "There is no difference between the two pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00147_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00147_b.png",
+    "has_diff": true,
+    "original_question": "Identify the non-matching elements in these pictures.",
+    "original_answer": "The dark colored car is in the after picture.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The dark colored car is in the after picture."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00148_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00148_b.png",
+    "has_diff": true,
+    "original_question": "Reveal the deviations in these images.",
+    "original_answer": "There is a dark colored suv approaching the corner and a red colored car in the right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is a dark colored suv approaching the corner and a red colored car in the right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00149_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00149_b.png",
+    "has_diff": true,
+    "original_question": "Locate the discrepancies between these visuals.",
+    "original_answer": "The person under the umbrella has changed positions.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person under the umbrella has changed positions."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00150_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00150_b.png",
+    "has_diff": true,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "A person appears in the first photo but not the next wearing a white top and unclear bottoms. In the second photo a white truck is entering the parking lot.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A person appears in the first photo but not the next wearing a white top and unclear bottoms. In the second photo a white truck is entering the parking lot."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00151_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00151_b.png",
+    "has_diff": false,
+    "original_question": "Describe the differences spotted in these photos.",
+    "original_answer": "No differences spotted.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00152_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00152_b.png",
+    "has_diff": true,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "The person next to the truck is not there anymore. The person walking is not there anymore.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The person next to the truck is not there anymore. The person walking is not there anymore."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00153_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00153_b.png",
+    "has_diff": true,
+    "original_question": "Detect the changes between these images.",
+    "original_answer": "A woman is walking on the left not the right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "A woman is walking on the left not the right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00154_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00154_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "No differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00155_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00155_b.png",
+    "has_diff": false,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There are no differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00156_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00156_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "I see no difference.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00157_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00157_b.png",
+    "has_diff": false,
+    "original_question": "Explain the variances between these photos.",
+    "original_answer": "There are no differences in the pictures.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00158_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00158_b.png",
+    "has_diff": false,
+    "original_question": "Find the divergences between these two pictures.",
+    "original_answer": "There are no differences between the two images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00159_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00159_b.png",
+    "has_diff": true,
+    "original_question": "Point out what differs between these two visuals.",
+    "original_answer": "There is now a blue truck in the lot. The person on the sidewalk is gone. The person in the lot is gone. There is now a black car on the crosswalk.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "There is now a blue truck in the lot. The person on the sidewalk is gone. The person in the lot is gone. There is now a black car on the crosswalk."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00160_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00160_b.png",
+    "has_diff": true,
+    "original_question": "Enumerate the differences between these visuals.",
+    "original_answer": "Blue truck backing out of parking spot on left. Blue truck parked in the second spot from the top on the right.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Blue truck backing out of parking spot on left. Blue truck parked in the second spot from the top on the right."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00161_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00161_b.png",
+    "has_diff": false,
+    "original_question": "List the variances found in these pictures.",
+    "original_answer": "There is no difference no people cars etc. .",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00162_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00162_b.png",
+    "has_diff": true,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "The people on the stairs are not there anymore.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "The people on the stairs are not there anymore."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00163_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00163_b.png",
+    "has_diff": false,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "No differences.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00164_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00164_b.png",
+    "has_diff": true,
+    "original_question": "Pinpoint the contrasts found in these images.",
+    "original_answer": "In the after image the people in the parking lot are in different places. There is a person walking in the street in the after image that is not in the before image.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "In the after image the people in the parking lot are in different places. There is a person walking in the street in the after image that is not in the before image."
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00165_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/benchmark/spot_the_diff/images/00165_b.png",
+    "has_diff": false,
+    "original_question": "Outline the disparities in these two images.",
+    "original_answer": "There is no difference between the images.",
+    "question": "Are these two images identical? If not, describe what changed.",
+    "answer": "Yes"
+  }
+]

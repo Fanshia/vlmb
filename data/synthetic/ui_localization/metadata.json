@@ -1,0 +1,1802 @@
+[
+  {
+    "image_path": "data/synthetic/ui_localization/images/00000.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.2944, \"cy\": 0.75, \"bbox\": [0.2562, 0.72, 0.3325, 0.78]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00001.png",
+    "question": "Where is the 'Email address' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.2967, \"bbox\": [0.0875, 0.2667, 0.3375, 0.3267]}",
+    "element_type": "text_field",
+    "element_label": "Email address",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00002.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.2637, \"cy\": 0.765, \"bbox\": [0.2512, 0.7483, 0.2762, 0.7817]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00003.png",
+    "question": "Where is the 'View details' link?",
+    "answer": "{\"cx\": 0.5488, \"cy\": 0.7883, \"bbox\": [0.505, 0.78, 0.5925, 0.7967]}",
+    "element_type": "link",
+    "element_label": "View details",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00004.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.6275, \"cy\": 0.8333, \"bbox\": [0.515, 0.8033, 0.74, 0.8633]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00005.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.645, \"cy\": 0.8833, \"bbox\": [0.63, 0.8633, 0.66, 0.9033]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00006.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.1125, \"cy\": 0.8133, \"bbox\": [0.0975, 0.7933, 0.1275, 0.8333]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00007.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.165, \"cy\": 0.7967, \"bbox\": [0.15, 0.7767, 0.18, 0.8167]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00008.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.6931, \"cy\": 0.7817, \"bbox\": [0.655, 0.7517, 0.7312, 0.8117]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00009.png",
+    "question": "Where is the 'Phone number' input field?",
+    "answer": "{\"cx\": 0.725, \"cy\": 0.7833, \"bbox\": [0.6, 0.7533, 0.85, 0.8133]}",
+    "element_type": "text_field",
+    "element_label": "Phone number",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00010.png",
+    "question": "Where is the 'Remember me' checkbox?",
+    "answer": "{\"cx\": 0.1, \"cy\": 0.4833, \"bbox\": [0.0875, 0.4667, 0.1125, 0.5]}",
+    "element_type": "checkbox",
+    "element_label": "Remember me",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00011.png",
+    "question": "Where is the 'Forgot password?' link?",
+    "answer": "{\"cx\": 0.1519, \"cy\": 0.5442, \"bbox\": [0.0875, 0.5333, 0.2162, 0.555]}",
+    "element_type": "link",
+    "element_label": "Forgot password?",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00012.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.635, \"cy\": 0.815, \"bbox\": [0.5225, 0.785, 0.7475, 0.845]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00013.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5088, \"cy\": 0.7967, \"bbox\": [0.4938, 0.7767, 0.5238, 0.8167]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00014.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.5012, \"cy\": 0.8567, \"bbox\": [0.4863, 0.8367, 0.5162, 0.8767]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00015.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.3263, \"cy\": 0.77, \"bbox\": [0.3113, 0.75, 0.3412, 0.79]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00016.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.4031, \"cy\": 0.895, \"bbox\": [0.365, 0.865, 0.4412, 0.925]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00017.png",
+    "question": "Where is the 'Username' input field?",
+    "answer": "{\"cx\": 0.6125, \"cy\": 0.4967, \"bbox\": [0.4875, 0.4667, 0.7375, 0.5267]}",
+    "element_type": "text_field",
+    "element_label": "Username",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00018.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.34, \"cy\": 0.8433, \"bbox\": [0.3275, 0.8267, 0.3525, 0.86]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00019.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00020.png",
+    "question": "Where is the 'Select country' dropdown?",
+    "answer": "{\"cx\": 0.6, \"cy\": 0.2967, \"bbox\": [0.4875, 0.2667, 0.7125, 0.3267]}",
+    "element_type": "dropdown",
+    "element_label": "Select country",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00021.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4975, \"cy\": 0.7633, \"bbox\": [0.4825, 0.7433, 0.5125, 0.7833]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00022.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.2025, \"cy\": 0.7867, \"bbox\": [0.1875, 0.7667, 0.2175, 0.8067]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00023.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.8867, \"bbox\": [0.1975, 0.8667, 0.2275, 0.9067]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00024.png",
+    "question": "Where is the 'Cancel' button?",
+    "answer": "{\"cx\": 0.2975, \"cy\": 0.63, \"bbox\": [0.25, 0.6, 0.345, 0.66]}",
+    "element_type": "button",
+    "element_label": "Cancel",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00025.png",
+    "question": "Where is the 'Full name' input field?",
+    "answer": "{\"cx\": 0.5437, \"cy\": 0.86, \"bbox\": [0.4188, 0.83, 0.6687, 0.89]}",
+    "element_type": "text_field",
+    "element_label": "Full name",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00026.png",
+    "question": "Where is the 'Enable notifications' checkbox?",
+    "answer": "{\"cx\": 0.1462, \"cy\": 0.785, \"bbox\": [0.1338, 0.7683, 0.1588, 0.8017]}",
+    "element_type": "checkbox",
+    "element_label": "Enable notifications",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00027.png",
+    "question": "Where is the 'Terms of Service' link?",
+    "answer": "{\"cx\": 0.15, \"cy\": 0.775, \"bbox\": [0.0875, 0.7667, 0.2125, 0.7833]}",
+    "element_type": "link",
+    "element_label": "Terms of Service",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00028.png",
+    "question": "Where is the 'Select country' dropdown?",
+    "answer": "{\"cx\": 0.6, \"cy\": 0.2967, \"bbox\": [0.4875, 0.2667, 0.7125, 0.3267]}",
+    "element_type": "dropdown",
+    "element_label": "Select country",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00029.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.6075, \"cy\": 0.8367, \"bbox\": [0.5925, 0.8167, 0.6225, 0.8567]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00030.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.52, \"cy\": 0.8067, \"bbox\": [0.505, 0.7867, 0.535, 0.8267]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00031.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.51, \"cy\": 0.865, \"bbox\": [0.495, 0.845, 0.525, 0.885]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00032.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.4881, \"cy\": 0.81, \"bbox\": [0.45, 0.78, 0.5262, 0.84]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00033.png",
+    "question": "Where is the 'Email address' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.2967, \"bbox\": [0.0875, 0.2667, 0.3375, 0.3267]}",
+    "element_type": "text_field",
+    "element_label": "Email address",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00034.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.13, \"cy\": 0.865, \"bbox\": [0.1175, 0.8483, 0.1425, 0.8817]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00035.png",
+    "question": "Where is the 'Learn more' link?",
+    "answer": "{\"cx\": 0.4481, \"cy\": 0.735, \"bbox\": [0.4075, 0.7267, 0.4888, 0.7433]}",
+    "element_type": "link",
+    "element_label": "Learn more",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00036.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.6187, \"cy\": 0.7733, \"bbox\": [0.5062, 0.7433, 0.7312, 0.8033]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00037.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.235, \"cy\": 0.84, \"bbox\": [0.22, 0.82, 0.25, 0.86]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00038.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.2487, \"cy\": 0.775, \"bbox\": [0.2338, 0.755, 0.2637, 0.795]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00039.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.3237, \"cy\": 0.785, \"bbox\": [0.3088, 0.765, 0.3387, 0.805]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00040.png",
+    "question": "Where is the 'Search' button?",
+    "answer": "{\"cx\": 0.5444, \"cy\": 0.7867, \"bbox\": [0.4963, 0.7567, 0.5925, 0.8167]}",
+    "element_type": "button",
+    "element_label": "Search",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00041.png",
+    "question": "Where is the 'Message' input field?",
+    "answer": "{\"cx\": 0.3425, \"cy\": 0.7967, \"bbox\": [0.2175, 0.7667, 0.4675, 0.8267]}",
+    "element_type": "text_field",
+    "element_label": "Message",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00042.png",
+    "question": "Where is the 'Enable notifications' checkbox?",
+    "answer": "{\"cx\": 0.2225, \"cy\": 0.8617, \"bbox\": [0.21, 0.845, 0.235, 0.8783]}",
+    "element_type": "checkbox",
+    "element_label": "Enable notifications",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00043.png",
+    "question": "Where is the 'Contact us' link?",
+    "answer": "{\"cx\": 0.4069, \"cy\": 0.82, \"bbox\": [0.3675, 0.8117, 0.4462, 0.8283]}",
+    "element_type": "link",
+    "element_label": "Contact us",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00044.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.3513, \"cy\": 0.7683, \"bbox\": [0.2387, 0.7383, 0.4637, 0.7983]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00045.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5363, \"cy\": 0.85, \"bbox\": [0.5212, 0.83, 0.5513, 0.87]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00046.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.6475, \"cy\": 0.7867, \"bbox\": [0.6325, 0.7667, 0.6625, 0.8067]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00047.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.1838, \"cy\": 0.7533, \"bbox\": [0.1688, 0.7333, 0.1988, 0.7733]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00048.png",
+    "question": "Where is the 'Continue' button?",
+    "answer": "{\"cx\": 0.6481, \"cy\": 0.825, \"bbox\": [0.5925, 0.795, 0.7037, 0.855]}",
+    "element_type": "button",
+    "element_label": "Continue",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00049.png",
+    "question": "Where is the 'Full name' input field?",
+    "answer": "{\"cx\": 0.7312, \"cy\": 0.8767, \"bbox\": [0.6062, 0.8467, 0.8562, 0.9067]}",
+    "element_type": "text_field",
+    "element_label": "Full name",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00050.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.4413, \"cy\": 0.7383, \"bbox\": [0.4288, 0.7217, 0.4537, 0.755]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00051.png",
+    "question": "Where is the 'Sign up' link?",
+    "answer": "{\"cx\": 0.6525, \"cy\": 0.8108, \"bbox\": [0.625, 0.8, 0.68, 0.8217]}",
+    "element_type": "link",
+    "element_label": "Sign up",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00052.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.3875, \"cy\": 0.86, \"bbox\": [0.275, 0.83, 0.5, 0.89]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00053.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4725, \"cy\": 0.8083, \"bbox\": [0.4575, 0.7883, 0.4875, 0.8283]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00054.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.365, \"cy\": 0.8283, \"bbox\": [0.35, 0.8083, 0.38, 0.8483]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00055.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2762, \"cy\": 0.76, \"bbox\": [0.2612, 0.74, 0.2913, 0.78]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00056.png",
+    "question": "Where is the 'Register' button?",
+    "answer": "{\"cx\": 0.1544, \"cy\": 0.8317, \"bbox\": [0.1013, 0.8017, 0.2075, 0.8617]}",
+    "element_type": "button",
+    "element_label": "Register",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00057.png",
+    "question": "Where is the 'Password' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.3967, \"bbox\": [0.0875, 0.3667, 0.3375, 0.4267]}",
+    "element_type": "text_field",
+    "element_label": "Password",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00058.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.3937, \"cy\": 0.7417, \"bbox\": [0.3812, 0.725, 0.4062, 0.7583]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00059.png",
+    "question": "Where is the 'Sign up' link?",
+    "answer": "{\"cx\": 0.4763, \"cy\": 0.7958, \"bbox\": [0.4487, 0.785, 0.5038, 0.8067]}",
+    "element_type": "link",
+    "element_label": "Sign up",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00060.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.2725, \"cy\": 0.8067, \"bbox\": [0.16, 0.7767, 0.385, 0.8367]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00061.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.1975, \"cy\": 0.8367, \"bbox\": [0.1825, 0.8167, 0.2125, 0.8567]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00062.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.2425, \"cy\": 0.785, \"bbox\": [0.2275, 0.765, 0.2575, 0.805]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00063.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2175, \"cy\": 0.7383, \"bbox\": [0.2025, 0.7183, 0.2325, 0.7583]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00064.png",
+    "question": "Where is the 'Submit' button?",
+    "answer": "{\"cx\": 0.7163, \"cy\": 0.825, \"bbox\": [0.6687, 0.795, 0.7638, 0.855]}",
+    "element_type": "button",
+    "element_label": "Submit",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00065.png",
+    "question": "Where is the 'Full name' input field?",
+    "answer": "{\"cx\": 0.7662, \"cy\": 0.755, \"bbox\": [0.6412, 0.725, 0.8912, 0.785]}",
+    "element_type": "text_field",
+    "element_label": "Full name",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00066.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.5137, \"cy\": 0.84, \"bbox\": [0.5012, 0.8233, 0.5262, 0.8567]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00067.png",
+    "question": "Where is the 'Contact us' link?",
+    "answer": "{\"cx\": 0.5231, \"cy\": 0.8217, \"bbox\": [0.4838, 0.8133, 0.5625, 0.83]}",
+    "element_type": "link",
+    "element_label": "Contact us",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00068.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.2313, \"cy\": 0.775, \"bbox\": [0.1187, 0.745, 0.3438, 0.805]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00069.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5837, \"cy\": 0.8367, \"bbox\": [0.5687, 0.8167, 0.5988, 0.8567]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00070.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.1663, \"cy\": 0.7467, \"bbox\": [0.1512, 0.7267, 0.1812, 0.7667]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00071.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2637, \"cy\": 0.84, \"bbox\": [0.2487, 0.82, 0.2787, 0.86]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00072.png",
+    "question": "Where is the 'Cancel' button?",
+    "answer": "{\"cx\": 0.2975, \"cy\": 0.63, \"bbox\": [0.25, 0.6, 0.345, 0.66]}",
+    "element_type": "button",
+    "element_label": "Cancel",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00073.png",
+    "question": "Where is the 'Message' input field?",
+    "answer": "{\"cx\": 0.365, \"cy\": 0.835, \"bbox\": [0.24, 0.805, 0.49, 0.865]}",
+    "element_type": "text_field",
+    "element_label": "Message",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00074.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.3738, \"cy\": 0.7917, \"bbox\": [0.3613, 0.775, 0.3862, 0.8083]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00075.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00076.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.6025, \"cy\": 0.8583, \"bbox\": [0.49, 0.8283, 0.715, 0.8883]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00077.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.27, \"cy\": 0.7767, \"bbox\": [0.255, 0.7567, 0.285, 0.7967]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00078.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.5188, \"cy\": 0.8167, \"bbox\": [0.5038, 0.7967, 0.5337, 0.8367]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00079.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.5388, \"cy\": 0.7467, \"bbox\": [0.5238, 0.7267, 0.5537, 0.7667]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00080.png",
+    "question": "Where is the 'Confirm' button?",
+    "answer": "{\"cx\": 0.5325, \"cy\": 0.85, \"bbox\": [0.4813, 0.82, 0.5837, 0.88]}",
+    "element_type": "button",
+    "element_label": "Confirm",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00081.png",
+    "question": "Where is the 'Phone number' input field?",
+    "answer": "{\"cx\": 0.5262, \"cy\": 0.76, \"bbox\": [0.4012, 0.73, 0.6512, 0.79]}",
+    "element_type": "text_field",
+    "element_label": "Phone number",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00082.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.4238, \"cy\": 0.8583, \"bbox\": [0.4113, 0.8417, 0.4363, 0.875]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00083.png",
+    "question": "Where is the 'Learn more' link?",
+    "answer": "{\"cx\": 0.2869, \"cy\": 0.8383, \"bbox\": [0.2462, 0.83, 0.3275, 0.8467]}",
+    "element_type": "link",
+    "element_label": "Learn more",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00084.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.635, \"cy\": 0.825, \"bbox\": [0.5225, 0.795, 0.7475, 0.855]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00085.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.3712, \"cy\": 0.7383, \"bbox\": [0.3563, 0.7183, 0.3862, 0.7583]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00086.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.5913, \"cy\": 0.75, \"bbox\": [0.5763, 0.73, 0.6062, 0.77]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00087.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.5513, \"cy\": 0.8, \"bbox\": [0.5363, 0.78, 0.5663, 0.82]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00088.png",
+    "question": "Where is the 'Register' button?",
+    "answer": "{\"cx\": 0.4931, \"cy\": 0.8833, \"bbox\": [0.44, 0.8533, 0.5463, 0.9133]}",
+    "element_type": "button",
+    "element_label": "Register",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00089.png",
+    "question": "Where is the 'Phone number' input field?",
+    "answer": "{\"cx\": 0.6288, \"cy\": 0.8367, \"bbox\": [0.5038, 0.8067, 0.7538, 0.8667]}",
+    "element_type": "text_field",
+    "element_label": "Phone number",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00090.png",
+    "question": "Where is the 'Enable notifications' checkbox?",
+    "answer": "{\"cx\": 0.5275, \"cy\": 0.855, \"bbox\": [0.515, 0.8383, 0.54, 0.8717]}",
+    "element_type": "checkbox",
+    "element_label": "Enable notifications",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00091.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00092.png",
+    "question": "Where is the 'Select country' dropdown?",
+    "answer": "{\"cx\": 0.6, \"cy\": 0.2967, \"bbox\": [0.4875, 0.2667, 0.7125, 0.3267]}",
+    "element_type": "dropdown",
+    "element_label": "Select country",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00093.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.58, \"cy\": 0.8167, \"bbox\": [0.565, 0.7967, 0.595, 0.8367]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00094.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.5862, \"cy\": 0.7983, \"bbox\": [0.5713, 0.7783, 0.6012, 0.8183]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00095.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4313, \"cy\": 0.7533, \"bbox\": [0.4163, 0.7333, 0.4462, 0.7733]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00096.png",
+    "question": "Where is the 'Reset' button?",
+    "answer": "{\"cx\": 0.2919, \"cy\": 0.7933, \"bbox\": [0.2487, 0.7633, 0.335, 0.8233]}",
+    "element_type": "button",
+    "element_label": "Reset",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00097.png",
+    "question": "Where is the 'Username' input field?",
+    "answer": "{\"cx\": 0.6125, \"cy\": 0.4967, \"bbox\": [0.4875, 0.4667, 0.7375, 0.5267]}",
+    "element_type": "text_field",
+    "element_label": "Username",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00098.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.375, \"cy\": 0.7733, \"bbox\": [0.3625, 0.7567, 0.3875, 0.79]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00099.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00100.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.2925, \"cy\": 0.8933, \"bbox\": [0.18, 0.8633, 0.405, 0.9233]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00101.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4975, \"cy\": 0.745, \"bbox\": [0.4825, 0.725, 0.5125, 0.765]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00102.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.2612, \"cy\": 0.7583, \"bbox\": [0.2462, 0.7383, 0.2762, 0.7783]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00103.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2475, \"cy\": 0.8383, \"bbox\": [0.2325, 0.8183, 0.2625, 0.8583]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00104.png",
+    "question": "Where is the 'Reset' button?",
+    "answer": "{\"cx\": 0.2956, \"cy\": 0.8483, \"bbox\": [0.2525, 0.8183, 0.3387, 0.8783]}",
+    "element_type": "button",
+    "element_label": "Reset",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00105.png",
+    "question": "Where is the 'Message' input field?",
+    "answer": "{\"cx\": 0.325, \"cy\": 0.8283, \"bbox\": [0.2, 0.7983, 0.45, 0.8583]}",
+    "element_type": "text_field",
+    "element_label": "Message",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00106.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.3825, \"cy\": 0.755, \"bbox\": [0.37, 0.7383, 0.395, 0.7717]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00107.png",
+    "question": "Where is the 'Learn more' link?",
+    "answer": "{\"cx\": 0.6006, \"cy\": 0.8333, \"bbox\": [0.56, 0.825, 0.6412, 0.8417]}",
+    "element_type": "link",
+    "element_label": "Learn more",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00108.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.2363, \"cy\": 0.815, \"bbox\": [0.1237, 0.785, 0.3488, 0.845]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00109.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.1325, \"cy\": 0.8683, \"bbox\": [0.1175, 0.8483, 0.1475, 0.8883]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00110.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.6725, \"cy\": 0.85, \"bbox\": [0.6575, 0.83, 0.6875, 0.87]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00111.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.2075, \"cy\": 0.84, \"bbox\": [0.1925, 0.82, 0.2225, 0.86]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00112.png",
+    "question": "Where is the 'Cancel' button?",
+    "answer": "{\"cx\": 0.2975, \"cy\": 0.63, \"bbox\": [0.25, 0.6, 0.345, 0.66]}",
+    "element_type": "button",
+    "element_label": "Cancel",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00113.png",
+    "question": "Where is the 'Phone number' input field?",
+    "answer": "{\"cx\": 0.265, \"cy\": 0.795, \"bbox\": [0.14, 0.765, 0.39, 0.825]}",
+    "element_type": "text_field",
+    "element_label": "Phone number",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00114.png",
+    "question": "Where is the 'Remember me' checkbox?",
+    "answer": "{\"cx\": 0.1, \"cy\": 0.4833, \"bbox\": [0.0875, 0.4667, 0.1125, 0.5]}",
+    "element_type": "checkbox",
+    "element_label": "Remember me",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00115.png",
+    "question": "Where is the 'Terms of Service' link?",
+    "answer": "{\"cx\": 0.15, \"cy\": 0.775, \"bbox\": [0.0875, 0.7667, 0.2125, 0.7833]}",
+    "element_type": "link",
+    "element_label": "Terms of Service",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00116.png",
+    "question": "Where is the 'Select country' dropdown?",
+    "answer": "{\"cx\": 0.6, \"cy\": 0.2967, \"bbox\": [0.4875, 0.2667, 0.7125, 0.3267]}",
+    "element_type": "dropdown",
+    "element_label": "Select country",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00117.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.465, \"cy\": 0.8217, \"bbox\": [0.45, 0.8017, 0.48, 0.8417]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00118.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.3137, \"cy\": 0.7567, \"bbox\": [0.2988, 0.7367, 0.3287, 0.7767]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00119.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.1362, \"cy\": 0.8783, \"bbox\": [0.1212, 0.8583, 0.1512, 0.8983]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00120.png",
+    "question": "Where is the 'Apply' button?",
+    "answer": "{\"cx\": 0.6269, \"cy\": 0.8717, \"bbox\": [0.585, 0.8417, 0.6687, 0.9017]}",
+    "element_type": "button",
+    "element_label": "Apply",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00121.png",
+    "question": "Where is the 'Email address' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.2967, \"bbox\": [0.0875, 0.2667, 0.3375, 0.3267]}",
+    "element_type": "text_field",
+    "element_label": "Email address",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00122.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.1425, \"cy\": 0.88, \"bbox\": [0.13, 0.8633, 0.155, 0.8967]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00123.png",
+    "question": "Where is the 'Terms of Service' link?",
+    "answer": "{\"cx\": 0.15, \"cy\": 0.775, \"bbox\": [0.0875, 0.7667, 0.2125, 0.7833]}",
+    "element_type": "link",
+    "element_label": "Terms of Service",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00124.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.2075, \"cy\": 0.8467, \"bbox\": [0.095, 0.8167, 0.32, 0.8767]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00125.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5125, \"cy\": 0.8533, \"bbox\": [0.4975, 0.8333, 0.5275, 0.8733]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00126.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.135, \"cy\": 0.8783, \"bbox\": [0.12, 0.8583, 0.15, 0.8983]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00127.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.5725, \"cy\": 0.8467, \"bbox\": [0.5575, 0.8267, 0.5875, 0.8667]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00128.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.1444, \"cy\": 0.835, \"bbox\": [0.1062, 0.805, 0.1825, 0.865]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00129.png",
+    "question": "Where is the 'Full name' input field?",
+    "answer": "{\"cx\": 0.6362, \"cy\": 0.8867, \"bbox\": [0.5112, 0.8567, 0.7612, 0.9167]}",
+    "element_type": "text_field",
+    "element_label": "Full name",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00130.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.2938, \"cy\": 0.88, \"bbox\": [0.2812, 0.8633, 0.3063, 0.8967]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00131.png",
+    "question": "Where is the 'View details' link?",
+    "answer": "{\"cx\": 0.44, \"cy\": 0.7717, \"bbox\": [0.3962, 0.7633, 0.4838, 0.78]}",
+    "element_type": "link",
+    "element_label": "View details",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00132.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.6013, \"cy\": 0.7567, \"bbox\": [0.4888, 0.7267, 0.7137, 0.7867]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00133.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5225, \"cy\": 0.7517, \"bbox\": [0.5075, 0.7317, 0.5375, 0.7717]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00134.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.4475, \"cy\": 0.75, \"bbox\": [0.4325, 0.73, 0.4625, 0.77]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00135.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.5975, \"cy\": 0.8633, \"bbox\": [0.5825, 0.8433, 0.6125, 0.8833]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00136.png",
+    "question": "Where is the 'Next' button?",
+    "answer": "{\"cx\": 0.6031, \"cy\": 0.8483, \"bbox\": [0.565, 0.8183, 0.6412, 0.8783]}",
+    "element_type": "button",
+    "element_label": "Next",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00137.png",
+    "question": "Where is the 'Email address' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.2967, \"bbox\": [0.0875, 0.2667, 0.3375, 0.3267]}",
+    "element_type": "text_field",
+    "element_label": "Email address",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00138.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.5125, \"cy\": 0.8467, \"bbox\": [0.5, 0.83, 0.525, 0.8633]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00139.png",
+    "question": "Where is the 'Terms of Service' link?",
+    "answer": "{\"cx\": 0.15, \"cy\": 0.775, \"bbox\": [0.0875, 0.7667, 0.2125, 0.7833]}",
+    "element_type": "link",
+    "element_label": "Terms of Service",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00140.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.69, \"cy\": 0.795, \"bbox\": [0.5775, 0.765, 0.8025, 0.825]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00141.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.575, \"cy\": 0.835, \"bbox\": [0.56, 0.815, 0.59, 0.855]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00142.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.1337, \"cy\": 0.8767, \"bbox\": [0.1187, 0.8567, 0.1487, 0.8967]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00143.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.6475, \"cy\": 0.885, \"bbox\": [0.6325, 0.865, 0.6625, 0.905]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00144.png",
+    "question": "Where is the 'Reset' button?",
+    "answer": "{\"cx\": 0.3094, \"cy\": 0.8467, \"bbox\": [0.2662, 0.8167, 0.3525, 0.8767]}",
+    "element_type": "button",
+    "element_label": "Reset",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00145.png",
+    "question": "Where is the 'Address' input field?",
+    "answer": "{\"cx\": 0.5175, \"cy\": 0.8833, \"bbox\": [0.3925, 0.8533, 0.6425, 0.9133]}",
+    "element_type": "text_field",
+    "element_label": "Address",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00146.png",
+    "question": "Where is the 'Subscribe to newsletter' checkbox?",
+    "answer": "{\"cx\": 0.5, \"cy\": 0.4, \"bbox\": [0.4875, 0.3833, 0.5125, 0.4167]}",
+    "element_type": "checkbox",
+    "element_label": "Subscribe to newsletter",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00147.png",
+    "question": "Where is the 'Learn more' link?",
+    "answer": "{\"cx\": 0.3419, \"cy\": 0.795, \"bbox\": [0.3013, 0.7867, 0.3825, 0.8033]}",
+    "element_type": "link",
+    "element_label": "Learn more",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00148.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.59, \"cy\": 0.7633, \"bbox\": [0.4775, 0.7333, 0.7025, 0.7933]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00149.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.6663, \"cy\": 0.7617, \"bbox\": [0.6512, 0.7417, 0.6813, 0.7817]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00150.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.6462, \"cy\": 0.8, \"bbox\": [0.6312, 0.78, 0.6613, 0.82]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00151.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4, \"cy\": 0.84, \"bbox\": [0.385, 0.82, 0.415, 0.86]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00152.png",
+    "question": "Where is the 'Cancel' button?",
+    "answer": "{\"cx\": 0.2975, \"cy\": 0.63, \"bbox\": [0.25, 0.6, 0.345, 0.66]}",
+    "element_type": "button",
+    "element_label": "Cancel",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00153.png",
+    "question": "Where is the 'Username' input field?",
+    "answer": "{\"cx\": 0.6125, \"cy\": 0.4967, \"bbox\": [0.4875, 0.4667, 0.7375, 0.5267]}",
+    "element_type": "text_field",
+    "element_label": "Username",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00154.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.4138, \"cy\": 0.7367, \"bbox\": [0.4012, 0.72, 0.4263, 0.7533]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00155.png",
+    "question": "Where is the 'Terms of Service' link?",
+    "answer": "{\"cx\": 0.15, \"cy\": 0.775, \"bbox\": [0.0875, 0.7667, 0.2125, 0.7833]}",
+    "element_type": "link",
+    "element_label": "Terms of Service",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00156.png",
+    "question": "Where is the 'Choose category' dropdown?",
+    "answer": "{\"cx\": 0.7, \"cy\": 0.76, \"bbox\": [0.5875, 0.73, 0.8125, 0.79]}",
+    "element_type": "dropdown",
+    "element_label": "Choose category",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00157.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.65, \"cy\": 0.8817, \"bbox\": [0.635, 0.8617, 0.665, 0.9017]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00158.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.2625, \"cy\": 0.7917, \"bbox\": [0.2475, 0.7717, 0.2775, 0.8117]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00159.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.3263, \"cy\": 0.7367, \"bbox\": [0.3113, 0.7167, 0.3412, 0.7567]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "train"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00160.png",
+    "question": "Where is the 'Cancel' button?",
+    "answer": "{\"cx\": 0.2975, \"cy\": 0.63, \"bbox\": [0.25, 0.6, 0.345, 0.66]}",
+    "element_type": "button",
+    "element_label": "Cancel",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00161.png",
+    "question": "Where is the 'Search' input field?",
+    "answer": "{\"cx\": 0.5825, \"cy\": 0.8233, \"bbox\": [0.4575, 0.7933, 0.7075, 0.8533]}",
+    "element_type": "text_field",
+    "element_label": "Search",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00162.png",
+    "question": "Where is the 'Remember me' checkbox?",
+    "answer": "{\"cx\": 0.1, \"cy\": 0.4833, \"bbox\": [0.0875, 0.4667, 0.1125, 0.5]}",
+    "element_type": "checkbox",
+    "element_label": "Remember me",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00163.png",
+    "question": "Where is the 'View details' link?",
+    "answer": "{\"cx\": 0.335, \"cy\": 0.815, \"bbox\": [0.2913, 0.8067, 0.3787, 0.8233]}",
+    "element_type": "link",
+    "element_label": "View details",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00164.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.7012, \"cy\": 0.8867, \"bbox\": [0.5887, 0.8567, 0.8137, 0.9167]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00165.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.5225, \"cy\": 0.8817, \"bbox\": [0.5075, 0.8617, 0.5375, 0.9017]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00166.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.37, \"cy\": 0.75, \"bbox\": [0.355, 0.73, 0.385, 0.77]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00167.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4625, \"cy\": 0.7517, \"bbox\": [0.4475, 0.7317, 0.4775, 0.7717]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00168.png",
+    "question": "Where is the 'Upload' button?",
+    "answer": "{\"cx\": 0.4681, \"cy\": 0.8283, \"bbox\": [0.42, 0.7983, 0.5162, 0.8583]}",
+    "element_type": "button",
+    "element_label": "Upload",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00169.png",
+    "question": "Where is the 'Email address' input field?",
+    "answer": "{\"cx\": 0.2125, \"cy\": 0.2967, \"bbox\": [0.0875, 0.2667, 0.3375, 0.3267]}",
+    "element_type": "text_field",
+    "element_label": "Email address",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00170.png",
+    "question": "Where is the 'Enable notifications' checkbox?",
+    "answer": "{\"cx\": 0.4437, \"cy\": 0.7783, \"bbox\": [0.4313, 0.7617, 0.4562, 0.795]}",
+    "element_type": "checkbox",
+    "element_label": "Enable notifications",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00171.png",
+    "question": "Where is the 'Sign up' link?",
+    "answer": "{\"cx\": 0.3925, \"cy\": 0.8458, \"bbox\": [0.365, 0.835, 0.42, 0.8567]}",
+    "element_type": "link",
+    "element_label": "Sign up",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00172.png",
+    "question": "Where is the 'Select country' dropdown?",
+    "answer": "{\"cx\": 0.6, \"cy\": 0.2967, \"bbox\": [0.4875, 0.2667, 0.7125, 0.3267]}",
+    "element_type": "dropdown",
+    "element_label": "Select country",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00173.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.3375, \"cy\": 0.795, \"bbox\": [0.3225, 0.775, 0.3525, 0.815]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00174.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.28, \"cy\": 0.8167, \"bbox\": [0.265, 0.7967, 0.295, 0.8367]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00175.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4037, \"cy\": 0.7883, \"bbox\": [0.3887, 0.7683, 0.4188, 0.8083]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00176.png",
+    "question": "Where is the 'Continue' button?",
+    "answer": "{\"cx\": 0.5169, \"cy\": 0.7617, \"bbox\": [0.4612, 0.7317, 0.5725, 0.7917]}",
+    "element_type": "button",
+    "element_label": "Continue",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00177.png",
+    "question": "Where is the 'Address' input field?",
+    "answer": "{\"cx\": 0.52, \"cy\": 0.805, \"bbox\": [0.395, 0.775, 0.645, 0.835]}",
+    "element_type": "text_field",
+    "element_label": "Address",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00178.png",
+    "question": "Where is the 'I agree to terms' checkbox?",
+    "answer": "{\"cx\": 0.5437, \"cy\": 0.88, \"bbox\": [0.5312, 0.8633, 0.5563, 0.8967]}",
+    "element_type": "checkbox",
+    "element_label": "I agree to terms",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00179.png",
+    "question": "Where is the 'Forgot password?' link?",
+    "answer": "{\"cx\": 0.1519, \"cy\": 0.5442, \"bbox\": [0.0875, 0.5333, 0.2162, 0.555]}",
+    "element_type": "link",
+    "element_label": "Forgot password?",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00180.png",
+    "question": "Where is the 'Sort by' dropdown?",
+    "answer": "{\"cx\": 0.3163, \"cy\": 0.8017, \"bbox\": [0.2037, 0.7717, 0.4288, 0.8317]}",
+    "element_type": "dropdown",
+    "element_label": "Sort by",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00181.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4025, \"cy\": 0.805, \"bbox\": [0.3875, 0.785, 0.4175, 0.825]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00182.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.6013, \"cy\": 0.8583, \"bbox\": [0.5863, 0.8383, 0.6162, 0.8783]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00183.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4125, \"cy\": 0.74, \"bbox\": [0.3975, 0.72, 0.4275, 0.76]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00184.png",
+    "question": "Where is the 'Sign In' button?",
+    "answer": "{\"cx\": 0.135, \"cy\": 0.63, \"bbox\": [0.0875, 0.6, 0.1825, 0.66]}",
+    "element_type": "button",
+    "element_label": "Sign In",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00185.png",
+    "question": "Where is the 'Address' input field?",
+    "answer": "{\"cx\": 0.7137, \"cy\": 0.8333, \"bbox\": [0.5887, 0.8033, 0.8387, 0.8633]}",
+    "element_type": "text_field",
+    "element_label": "Address",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00186.png",
+    "question": "Where is the 'Keep me signed in' checkbox?",
+    "answer": "{\"cx\": 0.5513, \"cy\": 0.7433, \"bbox\": [0.5387, 0.7267, 0.5637, 0.76]}",
+    "element_type": "checkbox",
+    "element_label": "Keep me signed in",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00187.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00188.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.5288, \"cy\": 0.7883, \"bbox\": [0.4163, 0.7583, 0.6412, 0.8183]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00189.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4337, \"cy\": 0.87, \"bbox\": [0.4188, 0.85, 0.4487, 0.89]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00190.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.5388, \"cy\": 0.8233, \"bbox\": [0.5238, 0.8033, 0.5537, 0.8433]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00191.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4537, \"cy\": 0.78, \"bbox\": [0.4387, 0.76, 0.4688, 0.8]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00192.png",
+    "question": "Where is the 'Sign In' button?",
+    "answer": "{\"cx\": 0.135, \"cy\": 0.63, \"bbox\": [0.0875, 0.6, 0.1825, 0.66]}",
+    "element_type": "button",
+    "element_label": "Sign In",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00193.png",
+    "question": "Where is the 'Search' input field?",
+    "answer": "{\"cx\": 0.335, \"cy\": 0.8533, \"bbox\": [0.21, 0.8233, 0.46, 0.8833]}",
+    "element_type": "text_field",
+    "element_label": "Search",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00194.png",
+    "question": "Where is the 'Enable notifications' checkbox?",
+    "answer": "{\"cx\": 0.1862, \"cy\": 0.79, \"bbox\": [0.1737, 0.7733, 0.1988, 0.8067]}",
+    "element_type": "checkbox",
+    "element_label": "Enable notifications",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00195.png",
+    "question": "Where is the 'Privacy Policy' link?",
+    "answer": "{\"cx\": 0.3525, \"cy\": 0.7775, \"bbox\": [0.3, 0.7667, 0.405, 0.7883]}",
+    "element_type": "link",
+    "element_label": "Privacy Policy",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00196.png",
+    "question": "Where is the 'Filter by' dropdown?",
+    "answer": "{\"cx\": 0.5575, \"cy\": 0.79, \"bbox\": [0.445, 0.76, 0.67, 0.82]}",
+    "element_type": "dropdown",
+    "element_label": "Filter by",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00197.png",
+    "question": "Where is the search icon?",
+    "answer": "{\"cx\": 0.4713, \"cy\": 0.7867, \"bbox\": [0.4562, 0.7667, 0.4863, 0.8067]}",
+    "element_type": "icon_search",
+    "element_label": "search icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00198.png",
+    "question": "Where is the settings icon?",
+    "answer": "{\"cx\": 0.68, \"cy\": 0.8367, \"bbox\": [0.665, 0.8167, 0.695, 0.8567]}",
+    "element_type": "icon_settings",
+    "element_label": "settings icon",
+    "task": "ui_localization",
+    "split": "test"
+  },
+  {
+    "image_path": "data/synthetic/ui_localization/images/00199.png",
+    "question": "Where is the close button (X icon)?",
+    "answer": "{\"cx\": 0.4513, \"cy\": 0.8483, \"bbox\": [0.4363, 0.8283, 0.4662, 0.8683]}",
+    "element_type": "icon_close",
+    "element_label": "close button",
+    "task": "ui_localization",
+    "split": "test"
+  }
+]

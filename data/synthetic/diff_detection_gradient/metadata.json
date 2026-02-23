@@ -1,0 +1,1082 @@
+[
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00000_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00000_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00001_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00001_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00002_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00002_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00003_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00003_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00004_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00004_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00005_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00005_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00006_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00006_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00007_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00007_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00008_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00008_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00009_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00009_b.png",
+    "diff_type": "chart",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00010_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00010_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 27.1,
+    "change_description": "Product C changed from 55.7 to 40.6"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00011_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00011_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 26.5,
+    "change_description": "Product C changed from 88.2 to 64.8"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00012_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00012_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 39.5,
+    "change_description": "Product B changed from 71.3 to 99.5"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00013_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00013_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 35.7,
+    "change_description": "Product D changed from 88.9 to 57.2"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00014_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00014_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 28.3,
+    "change_description": "Product E changed from 72.8 to 52.2"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00015_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00015_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 29.5,
+    "change_description": "Product A changed from 80.2 to 103.9"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00016_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00016_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 29.3,
+    "change_description": "Product E changed from 92.3 to 65.2"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00017_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00017_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 39.7,
+    "change_description": "Product E changed from 34.2 to 47.8"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00018_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00018_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 38.8,
+    "change_description": "Product F changed from 83.2 to 112.0"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00019_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00019_b.png",
+    "diff_type": "chart",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 33.7,
+    "change_description": "Product D changed from 37.7 to 50.4"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00020_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00020_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.4,
+    "change_description": "Product A changed from 56.9 to 61.1"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00021_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00021_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.1,
+    "change_description": "Product C changed from 74.9 to 69.6"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00022_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00022_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.0,
+    "change_description": "Product E changed from 63.0 to 58.0"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00023_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00023_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 5.2,
+    "change_description": "Product A changed from 22.0 to 20.9"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00024_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00024_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 5.1,
+    "change_description": "Product F changed from 24.6 to 25.9"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00025_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00025_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.5,
+    "change_description": "Product A changed from 66.5 to 61.5"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00026_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00026_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 5.8,
+    "change_description": "Product E changed from 87.8 to 82.7"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00027_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00027_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 9.6,
+    "change_description": "Product E changed from 45.7 to 41.3"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00028_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00028_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 9.2,
+    "change_description": "Product D changed from 85.6 to 93.5"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00029_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00029_b.png",
+    "diff_type": "chart",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 6.2,
+    "change_description": "Product B changed from 71.8 to 76.3"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00030_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00030_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.6,
+    "change_description": "Product F changed from 66.6 to 67.7"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00031_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00031_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.8,
+    "change_description": "Product D changed from 72.4 to 73.7"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00032_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00032_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.5,
+    "change_description": "Product A changed from 22.4 to 22.1"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00033_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00033_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.6,
+    "change_description": "Product C changed from 88.1 to 89.5"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00034_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00034_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.7,
+    "change_description": "Product A changed from 23.7 to 23.1"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00035_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00035_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 3.0,
+    "change_description": "Product A changed from 94.0 to 91.2"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00036_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00036_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.7,
+    "change_description": "Product D changed from 42.7 to 43.9"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00037_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00037_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.0,
+    "change_description": "Product F changed from 39.2 to 40.0"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00038_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00038_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.9,
+    "change_description": "Product C changed from 83.8 to 81.4"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00039_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00039_b.png",
+    "diff_type": "chart",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.7,
+    "change_description": "Product D changed from 57.1 to 56.1"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00040_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00040_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00041_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00041_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00042_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00042_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00043_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00043_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00044_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00044_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00045_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00045_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00046_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00046_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00047_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00047_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00048_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00048_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00049_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00049_b.png",
+    "diff_type": "table",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00050_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00050_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 33.0,
+    "change_description": "Q3 Revenue changed from 188 to 250"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00051_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00051_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 25.4,
+    "change_description": "Q2 Expenses changed from 67 to 50"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00052_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00052_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 36.0,
+    "change_description": "Q1 Revenue changed from 164 to 105"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00053_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00053_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 29.6,
+    "change_description": "Q1 Expenses changed from 98 to 127"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00054_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00054_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 25.3,
+    "change_description": "Q3 Profit changed from 75 to 56"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00055_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00055_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 37.5,
+    "change_description": "Q4 Growth% changed from -8 to -5"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00056_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00056_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 30.9,
+    "change_description": "Q3 Expenses changed from 110 to 144"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00057_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00057_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 40.0,
+    "change_description": "Q4 Profit changed from -5 to -3"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00058_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00058_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 32.4,
+    "change_description": "Q1 Revenue changed from 182 to 123"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00059_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00059_b.png",
+    "diff_type": "table",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 26.9,
+    "change_description": "Q3 Revenue changed from 108 to 137"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00060_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00060_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.0,
+    "change_description": "Q4 Revenue changed from 57 to 61"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00061_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00061_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.8,
+    "change_description": "Q3 Revenue changed from 57 to 52"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00062_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00062_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.3,
+    "change_description": "Q4 Revenue changed from 109 to 117"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00063_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00063_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 6.0,
+    "change_description": "Q1 Profit changed from 50 to 47"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00064_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00064_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.3,
+    "change_description": "Q1 Expenses changed from 132 to 143"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00065_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00065_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.6,
+    "change_description": "Q1 Expenses changed from 119 to 128"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00066_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00066_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 6.5,
+    "change_description": "Q2 Revenue changed from 154 to 144"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00067_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00067_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 20.0,
+    "change_description": "Q3 Growth% changed from 5 to 6"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00068_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00068_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 10.5,
+    "change_description": "Q2 Growth% changed from 19 to 21"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00069_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00069_b.png",
+    "diff_type": "table",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 11.1,
+    "change_description": "Q3 Growth% changed from -9 to -10"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00070_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00070_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.3,
+    "change_description": "Q1 Expenses changed from 43 to 42"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00071_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00071_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 20.0,
+    "change_description": "Q4 Profit changed from 5 to 4"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00072_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00072_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.3,
+    "change_description": "Q4 Expenses changed from 75 to 76"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00073_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00073_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.9,
+    "change_description": "Q4 Revenue changed from 105 to 102"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00074_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00074_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 0.9,
+    "change_description": "Q3 Expenses changed from 109 to 110"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00075_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00075_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.8,
+    "change_description": "Q4 Expenses changed from 112 to 110"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00076_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00076_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 7.1,
+    "change_description": "Q2 Growth% changed from 14 to 15"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00077_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00077_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 100.0,
+    "change_description": "Q1 Profit changed from -1 to 0"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00078_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00078_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.8,
+    "change_description": "Q3 Profit changed from 56 to 55"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00079_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00079_b.png",
+    "diff_type": "table",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 10.0,
+    "change_description": "Q2 Growth% changed from -10 to -11"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00080_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00080_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00081_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00081_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00082_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00082_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00083_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00083_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00084_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00084_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00085_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00085_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00086_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00086_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00087_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00087_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00088_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00088_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00089_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00089_b.png",
+    "diff_type": "ui",
+    "difficulty": "same",
+    "has_diff": false,
+    "diff_pct": 0.0,
+    "change_description": ""
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00090_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00090_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 35.8,
+    "change_description": "Orders Today changed from 109 to 70"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00091_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00091_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 26.8,
+    "change_description": "Orders Today changed from 605 to 443"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00092_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00092_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 38.3,
+    "change_description": "Orders Today changed from 201 to 124"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00093_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00093_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 33.4,
+    "change_description": "Orders Today changed from 727 to 970"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00094_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00094_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 28.2,
+    "change_description": "Orders Today changed from 284 to 364"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00095_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00095_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 33.4,
+    "change_description": "Active Users changed from 6,768 to 9,026"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00096_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00096_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 29.4,
+    "change_description": "Revenue changed from 31,369 to 40,607"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00097_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00097_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 34.5,
+    "change_description": "Revenue changed from 65,565 to 88,195"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00098_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00098_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 36.8,
+    "change_description": "Revenue changed from 20,562 to 13,005"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00099_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00099_b.png",
+    "diff_type": "ui",
+    "difficulty": "easy",
+    "has_diff": true,
+    "diff_pct": 28.3,
+    "change_description": "Active Users changed from 3,827 to 2,745"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00100_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00100_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 5.6,
+    "change_description": "Active Users changed from 9,774 to 10,322"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00101_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00101_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 6.2,
+    "change_description": "Orders Today changed from 854 to 907"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00102_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00102_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.6,
+    "change_description": "Active Users changed from 4,630 to 4,981"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00103_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00103_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 6.4,
+    "change_description": "Orders Today changed from 482 to 451"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00104_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00104_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.5,
+    "change_description": "Revenue changed from 7,031 to 7,560"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00105_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00105_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 5.8,
+    "change_description": "Orders Today changed from 931 to 877"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00106_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00106_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.9,
+    "change_description": "Active Users changed from 9,363 to 10,197"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00107_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00107_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.8,
+    "change_description": "Active Users changed from 4,497 to 4,893"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00108_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00108_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 8.1,
+    "change_description": "Active Users changed from 3,171 to 2,915"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00109_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00109_b.png",
+    "diff_type": "ui",
+    "difficulty": "medium",
+    "has_diff": true,
+    "diff_pct": 7.3,
+    "change_description": "Orders Today changed from 710 to 658"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00110_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00110_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.3,
+    "change_description": "Active Users changed from 4,605 to 4,712"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00111_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00111_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.7,
+    "change_description": "Revenue changed from 46,149 to 47,393"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00112_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00112_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.4,
+    "change_description": "Revenue changed from 57,671 to 58,468"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00113_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00113_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.1,
+    "change_description": "Active Users changed from 5,779 to 5,717"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00114_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00114_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 2.5,
+    "change_description": "Revenue changed from 62,828 to 61,288"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00115_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00115_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.6,
+    "change_description": "Active Users changed from 5,261 to 5,346"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00116_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00116_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.7,
+    "change_description": "Active Users changed from 9,839 to 10,007"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00117_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00117_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.0,
+    "change_description": "Active Users changed from 2,004 to 2,025"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00118_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00118_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 3.0,
+    "change_description": "Orders Today changed from 940 to 968"
+  },
+  {
+    "image_path_a": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00119_a.png",
+    "image_path_b": "/Users/xiafan/vlmb/data/synthetic/diff_detection_gradient/images/00119_b.png",
+    "diff_type": "ui",
+    "difficulty": "hard",
+    "has_diff": true,
+    "diff_pct": 1.2,
+    "change_description": "Orders Today changed from 321 to 325"
+  }
+]

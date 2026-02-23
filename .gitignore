@@ -1,0 +1,34 @@
+# ── Benchmark images (large, re-downloadable) ─────────────────────────────────
+data/benchmark/*/images/
+
+# ── Synthetic generated images ────────────────────────────────────────────────
+data/synthetic/*/images/
+data/synthetic/vlmb_data/
+
+# ── Tile pipeline outputs (re-generatable) ────────────────────────────────────
+finetune_data_generate/tiles/
+finetune_data_generate/tiles_dedup/
+finetune_data_generate/tiles_vstar/
+finetune_data_generate/tiles_dedup_vstar/
+
+# ── Benchmark PDFs & large non-image assets ───────────────────────────────────
+data/benchmark/checkboxqa/pdfs/
+
+# ── Generated example image grids (re-generatable) ────────────────────────────
+finetune_data_generate/examples/
+finetune_data_generate/examples_clip/
+finetune_data_generate/examples_clip_vstar/
+finetune_data_generate/similar_example.png
+finetune_data_generate/similar_clip_example.png
+
+# ── Claude Code internal ────────────────────────────────────────────────────────
+.claude/
+
+# ── Python cache ───────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
