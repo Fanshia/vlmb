@@ -2,48 +2,6 @@
 
 A systematic empirical investigation into where and why Claude Haiku 4.5 fails at visual perception tasks.
 
-## Core Hypothesis
-
-> **When critical visual information is encoded by only a small fraction of visual tokens, the model selectively ignores it — regardless of image resolution, accuracy drops monotonically as the signal-to-token ratio decreases.**
-
-## Falsification Protocol
-
-Every observed failure is tested against three alternative explanations before being attributed to perception:
-
-```
-[Observed failure]
-      │
-      ▼
-① Reasoning ablation — replace image with text description
-  If text ≈ image accuracy → reasoning bottleneck, not perception ✗
-      │
-      ▼
-② Output grounding — ask for natural language description (no coordinates/format)
-  If model can describe but not output structured result → output grounding, not perception ✗
-      │
-      ▼
-③ Generation bias — pixel-identical control group
-  If identical input still produces wrong output → output bias, not perception ✗
-      │
-      ▼
-[Confirmed Perception Blind Spot]
-      │
-      ▼
-④ Difficulty gradient — vary the critical-info token ratio, plot accuracy curve
-```
-
-## Results
-
-| Case | Task | Verdict | Key Finding |
-|------|------|---------|-------------|
-| 1 | Attribute Recognition | ✅ Perception | fintabnetqa 94% → DocVQA 89% → V\*Bench 46%; model denies target exists |
-| 2 | Flowchart Tracing | ✅ Perception | Image 80% vs. text edge-list 97.5% (+17.5pp); arrow parsing fails, not reasoning |
-| 3 | Visual Comparison | ⚠️ Partial | Perception failure only when visual difference < 10%; multi-step math is reasoning |
-| 4 | Line Intersection | ✅ Perception | Abstract synthetic: Haiku > GPT-4o; real stock charts: 4/4 cases fail |
-| 5 | Spatial Localization | ❌ Falsified | Model describes position correctly — output grounding failure, not perception |
-| 6 | Chart Reasoning | ❌ Falsified | Text-input accuracy ≈ image-input; arithmetic/ratio reasoning is the bottleneck |
-| 7 | Trend Analysis | 🔄 In progress | Counting inflection points since a specific month; data generator in progress |
-
 ## Project Structure
 
 ```
