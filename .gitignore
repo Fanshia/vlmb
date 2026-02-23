@@ -21,6 +21,10 @@ finetune_data_generate/examples_clip_vstar/
 finetune_data_generate/similar_example.png
 finetune_data_generate/similar_clip_example.png
 
+# ── Private project notes (local only) ─────────────────────────────────────────
+analysis/project_notes.md
+analysis/project_notes_v2.md
+
 # ── Claude Code internal ────────────────────────────────────────────────────────
 .claude/
 
